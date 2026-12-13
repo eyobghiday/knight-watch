@@ -1,0 +1,32 @@
+{
+  "public_quality_weight": 0.5,
+  "batman_character_weight": 0.5,
+  "rating_weights": {
+    "imdb": 0.4,
+    "rt_critics": 0.25,
+    "rt_audience": 0.2,
+    "metacritic": 0.1,
+    "cinemascore": 0.05
+  },
+  "cinemascore_map": {
+    "A+": 10.0,
+    "A": 9.5,
+    "A-": 9.0,
+    "B+": 8.5,
+    "B": 8.0,
+    "B-": 7.5,
+    "C+": 7.0,
+    "C": 6.5,
+    "C-": 6.0,
+    "D+": 5.5,
+    "D": 5.0,
+    "D-": 4.5,
+    "F": 3.5
+  },
+  "labels": {
+    "strong_character_fit_min": 8.5,
+    "strong_overall_min_combined": 7.7,
+    "strong_overall_reception_min": 8.0,
+    "good_character_focus_min": 8.0
+  }
+}

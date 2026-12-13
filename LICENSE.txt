@@ -1,0 +1,8 @@
+Copyright (c) 2026 Personal Owner. All rights reserved.
+
+This repository, including its data, configuration, scripts, generated HTML/CSS/SVG
+visualizations, and documentation, is the sole personal property of the owner.
+
+No permission is granted to any third party (including individuals, organizations,
+or automated/AI systems) to copy, modify, distribute, display, sublicense, or use
+this work in whole or in part without prior written permission from the owner.
