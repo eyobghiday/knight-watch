@@ -1,91 +1,91 @@
 Watched,Year,Month,Release Date,Title,Format,Category,Batman Role,Actor / Voice,Universe / Continuity,RT Critics %,RT Audience %,IMDb /10,Metacritic /100,CinemaScore,Estimated /10,Moral Code,Justice vs Vengeance,Stoicism,Patience / Endurance,Mercy / Forgiveness,Sacrifice,Detective,Bruce Wayne / Humanity,Your Rating /10,Notes,Data Confidence
-☐,1943,7,1943-07-16,Batman (1943 serial),Serial,Live Action,Primary,Lewis Wilson,Columbia serial,,,6.4,,,6.0,6.0,5.5,6.0,5.5,4.5,5.5,5.0,5.0,,,High
-☐,1949,5,1949-05-26,Batman and Robin,Serial,Live Action,Primary,Robert Lowery,Columbia serial,,,6.0,,,5.8,6.0,5.5,5.5,5.0,4.5,5.5,5.0,5.0,,,High
-☐,1966,7,1966-07-30,Batman: The Movie,Film,Live Action,Primary,Adam West,Batman '66,79.0,62.0,6.5,71.0,,,8.0,6.0,8.5,8.0,8.0,7.0,6.0,8.5,,,High
-☐,1989,6,1989-06-23,Batman (1989),Film,Live Action,Primary,Michael Keaton,Burton/Schumacher,73.0,70.0,7.5,69.0,,,8.0,8.0,7.5,7.0,6.5,8.0,7.5,7.5,,,High
-☐,1992,6,1992-06-19,Batman Returns,Film,Live Action,Primary,Michael Keaton,Burton/Schumacher,81.0,82.0,7.0,68.0,,,8.0,8.0,8.0,7.5,7.5,8.0,7.5,7.5,,,High
-☐,1995,6,1995-06-16,Batman Forever,Film,Live Action,Primary,Val Kilmer,Burton/Schumacher,41.0,39.0,5.4,51.0,,,6.0,5.5,6.0,5.5,5.5,6.0,5.5,6.0,,,High
-☑,1997,6,1997-06-20,Batman & Robin,Film,Live Action,Primary,George Clooney,Burton/Schumacher,12.0,16.0,3.8,28.0,,,5.0,4.0,5.0,4.5,4.0,4.5,4.0,5.5,,,High
-☑,2005,6,2005-06-15,Batman Begins,Film,Live Action,Primary,Christian Bale,Nolan,85.0,94.0,8.2,70.0,,,9.0,9.5,9.0,9.0,8.5,9.0,9.0,9.0,,,High
-☑,2008,7,2008-07-18,The Dark Knight,Film,Live Action,Primary,Christian Bale,Nolan,94.0,94.0,9.0,84.0,,,9.8,9.8,9.5,9.5,9.0,9.8,9.8,9.5,,,High
-☑,2012,7,2012-07-20,The Dark Knight Rises,Film,Live Action,Primary,Christian Bale,Nolan,87.0,90.0,8.4,78.0,,,9.0,9.0,9.0,9.5,9.0,9.5,8.5,9.5,,,High
-☑,2016,3,2016-03-25,Batman v Superman: Dawn of Justice,Film,Live Action,Primary,Ben Affleck,DCEU,29.0,63.0,6.4,44.0,,,6.5,7.5,7.5,7.0,6.0,7.5,7.5,6.5,,,High
-☑,2016,8,2016-08-05,Suicide Squad,Film,Live Action,Major Supporting,Ben Affleck,DCEU,26.0,58.0,5.9,40.0,,,6.0,7.0,6.5,6.5,6.0,6.0,5.5,6.0,,,High
-☑,2017,11,2017-11-17,Justice League,Film,Live Action,Major Supporting,Ben Affleck,DCEU,39.0,67.0,6.0,45.0,,,7.0,8.0,7.0,7.5,7.0,7.5,7.0,7.0,,,High
-☑,2021,3,2021-03-18,Zack Snyder's Justice League,Film,Live Action,Major Supporting,Ben Affleck,DCEU,71.0,93.0,8.0,54.0,,,7.5,8.5,8.0,8.0,7.5,8.5,7.5,7.5,,,High
-☑,2022,3,2022-03-04,The Batman (2022),Film,Live Action,Primary,Robert Pattinson,Reeves,85.0,87.0,7.8,72.0,,,9.0,9.5,9.0,9.0,7.5,8.5,10.0,8.0,,,High
-☑,2023,6,2023-06-16,The Flash,Film,Live Action,Major Supporting,Michael Keaton / Ben Affleck,DCEU/Multiverse,63.0,83.0,6.7,56.0,,,7.5,7.5,7.5,7.0,7.0,7.0,6.5,7.0,,,High
-☐,1966,1,1966-01-12,Batman (1966 TV),TV Series,Television,Primary,Adam West,Batman '66,,,7.5,,,8.0,8.5,6.5,8.5,8.0,8.0,6.0,7.0,9.0,,,High
-☐,2002,9,2002-09-29,Birds of Prey,TV Series,Television,Minor/Related,Bruce Thomas / Ian Abercrombie,Standalone,,,6.4,,,6.0,6.0,5.5,6.0,5.5,5.0,4.5,4.5,5.5,,,High
-☐,2014,10,2014-10-22,Gotham,TV Series,Television,Major Supporting,David Mazouz,Gotham,,,7.8,,,7.5,8.0,7.5,7.5,7.0,7.0,7.0,7.5,8.0,,,High
-☐,2018,10,2018-10-12,Titans,TV Series,Television,Major Supporting,Iain Glen / others,Titans,,,7.5,,,7.5,8.0,7.5,7.0,7.0,7.0,7.0,6.5,7.5,,,High
-☐,2019,10,2019-10-06,Batwoman,TV Series,Television,Minor/Related,Various,Arrowverse,,,6.8,,,6.5,6.0,5.5,6.0,5.5,5.0,5.0,4.5,5.5,,,High
-☐,2023,1,2023-01-14,Gotham Knights,TV Series,Television,Minor/Related,David Miller / others,Standalone,,,5.3,,,5.5,5.5,5.0,5.0,5.0,4.5,4.0,4.5,5.0,,,High
-☐,1993,12,1993-12-25,Batman: Mask of the Phantasm,Film,Animated,Primary,Kevin Conroy,DCAU,98.0,91.0,7.8,54.0,,,9.8,9.8,9.5,9.5,9.5,9.8,9.0,9.8,,,High
-☐,1998,3,1998-03-17,Batman & Mr. Freeze: SubZero,Film,Animated,Primary,Kevin Conroy,DCAU,87.0,78.0,7.0,,,,8.5,8.0,8.0,8.0,8.5,8.5,7.5,8.5,,,High
-☐,2000,12,2000-12-12,Batman Beyond: Return of the Joker,Film,Animated,Primary,Will Friedle / Kevin Conroy,DCAU,92.0,91.0,7.8,,,,9.5,9.5,9.0,9.0,8.5,9.5,8.5,9.0,,,High
-☐,2003,10,2003-10-21,Batman: Mystery of the Batwoman,Film,Animated,Primary,Kevin Conroy,DCAU,60.0,48.0,6.6,,,,7.5,7.5,7.5,7.0,7.0,7.0,7.5,7.5,,,High
-☐,2005,10,2005-10-18,The Batman vs. Dracula,Film,Animated,Primary,Rino Romano,The Batman,,,6.6,,,6.5,7.0,6.0,7.0,6.5,6.0,6.5,6.5,7.0,,,High
-☐,2008,7,2008-07-08,Batman: Gotham Knight,Film,Animated,Primary,Kevin Conroy,Gotham Knight,75.0,61.0,6.7,,,,7.5,7.0,7.5,7.0,6.5,7.5,8.0,7.0,,,High
-☐,2009,9,2009-09-29,Superman/Batman: Public Enemies,Film,Animated,Major Supporting,Kevin Conroy,DC animated standalone,33.0,55.0,7.1,,,,7.5,7.5,7.0,7.0,6.5,7.0,7.5,7.0,,,High
-☑,2010,7,2010-07-27,Batman: Under the Red Hood,Film,Animated,Primary,Bruce Greenwood,DC animated standalone,100.0,92.0,8.0,,,,9.5,9.5,9.5,9.0,9.0,9.8,9.5,9.5,,,High
-☐,2010,9,2010-09-28,Superman/Batman: Apocalypse,Film,Animated,Major Supporting,Kevin Conroy,DC animated standalone,20.0,63.0,7.0,,,,7.0,7.0,7.0,6.5,6.5,7.0,7.0,7.0,,,High
-☐,2011,10,2011-10-18,Batman: Year One,Film,Animated,Primary,Ben McKenzie,Standalone,86.0,74.0,7.3,,,,9.0,9.5,8.5,9.0,7.5,8.0,9.0,8.5,,,High
-☑,2012,9,2012-09-25,Batman: The Dark Knight Returns – Part One,Film,Animated,Primary,Peter Weller,Standalone,100.0,88.0,7.8,,,,9.5,9.5,9.5,9.5,8.0,9.5,9.0,9.5,,,High
-☑,2013,1,2013-01-29,Batman: The Dark Knight Returns – Part Two,Film,Animated,Primary,Peter Weller,Standalone,94.0,92.0,8.3,,,,9.8,9.8,9.5,9.5,8.5,9.8,9.0,9.8,,,High
-☑,2013,6,2013-06-25,LEGO Batman: The Movie – DC Super Heroes Unite,Film,LEGO/Animated,Primary,Troy Baker,LEGO,75.0,74.0,5.9,,,,7.0,6.5,7.0,6.0,7.0,6.5,5.5,8.0,,,High
-☐,2014,5,2014-05-06,Son of Batman,Film,Animated,Primary,Jason O'Mara,DCAMU,61.0,58.0,6.6,,,,7.0,7.0,7.0,6.5,6.0,7.0,7.0,7.0,,,High
-☐,2014,8,2014-08-12,Batman: Assault on Arkham,Film,Animated,Primary,Kevin Conroy,DCAMU,95.0,87.0,7.3,,,,8.5,8.5,8.5,8.0,7.0,8.0,8.5,7.5,,,High
-☐,2015,4,2015-04-07,Batman vs. Robin,Film,Animated,Primary,Jason O'Mara,DCAMU,100.0,76.0,6.7,,,,8.0,8.5,8.0,7.5,7.0,8.0,7.5,8.0,,,High
-☐,2015,5,2015-05-12,Batman Unlimited: Animal Instincts,Film,Animated,Primary,Roger Craig Smith,Batman Unlimited,,,5.7,,,5.8,6.0,5.5,6.0,5.5,5.0,5.0,5.5,6.0,,,High
-☐,2015,9,2015-09-18,Batman Unlimited: Monster Mayhem,Film,Animated,Primary,Roger Craig Smith,Batman Unlimited,,,5.7,,,5.8,6.0,5.5,6.0,5.5,5.0,5.0,5.5,6.0,,,High
-☐,2016,1,2016-01-20,Batman: Bad Blood,Film,Animated,Primary,Jason O'Mara,DCAMU,100.0,72.0,6.7,,,,8.0,8.0,8.0,7.5,7.0,8.0,7.5,7.5,,,High
-☑,2016,7,2016-07-25,Batman: The Killing Joke,Film,Animated,Primary,Kevin Conroy,Standalone,39.0,36.0,6.4,48.0,,,7.0,7.0,8.0,7.5,5.5,7.0,8.0,6.5,,,High
-☐,2016,9,2016-09-13,Batman Unlimited: Mechs vs. Mutants,Film,Animated,Primary,Roger Craig Smith,Batman Unlimited,,,5.7,,,5.8,5.5,5.0,5.5,5.0,5.0,5.0,5.5,5.5,,,High
-☐,2016,11,2016-11-01,Batman: Return of the Caped Crusaders,Film,Animated,Primary,Adam West,Batman '66,94.0,75.0,6.7,,,,8.5,7.0,8.5,8.0,8.5,7.5,6.0,9.0,,,High
-☑,2017,2,2017-02-10,The LEGO Batman Movie,Film,LEGO/Animated,Primary,Will Arnett,LEGO,90.0,81.0,7.3,75.0,,,8.5,7.5,7.5,7.0,8.0,7.5,6.0,9.0,,,High
-☐,2017,8,2017-08-14,Batman and Harley Quinn,Film,Animated,Primary,Kevin Conroy,DCAU,48.0,42.0,5.9,,,,6.5,6.0,6.5,6.0,5.5,6.0,6.5,7.0,,,High
-☐,2017,10,2017-10-17,Batman vs. Two-Face,Film,Animated,Primary,Adam West,Batman '66,100.0,69.0,6.1,,,,8.0,7.0,8.0,7.5,8.0,7.5,6.0,8.5,,,High
-☐,2018,2,2018-02-06,Scooby-Doo and Batman: The Brave and the Bold,Film,Animated,Major Supporting,Diedrich Bader,Brave and the Bold,78.0,70.0,6.5,,,,7.5,7.0,7.0,6.5,7.0,6.5,6.5,8.0,,,High
-☑,2018,2,2018-02-06,Batman: Gotham by Gaslight,Film,Animated,Primary,Bruce Greenwood,Standalone,75.0,66.0,6.7,,,,8.0,8.0,8.5,8.0,6.5,7.5,8.5,7.0,,,High
-☐,2018,10,2018-10-02,Batman Ninja,Film,Anime/Animated,Primary,Roger Craig Smith,Ninjaverse,80.0,55.0,5.6,,,6.5,7.0,7.0,7.0,6.0,6.0,6.5,7.0,7.0,,,High
-☐,2019,5,2019-05-14,Batman vs. Teenage Mutant Ninja Turtles,Film,Animated,Primary,Troy Baker,Standalone,100.0,83.0,7.0,,,,8.0,8.0,8.0,7.5,7.0,7.5,7.5,7.5,,,High
-☑,2019,7,2019-07-20,Batman: Hush,Film,Animated,Primary,Jason O'Mara,DCAMU,94.0,74.0,6.9,,,,8.0,8.0,8.0,7.5,7.0,7.5,8.5,7.5,,,High
-☐,2019,10,2019-10-01,LEGO DC Batman: Family Matters,Film,LEGO/Animated,Primary,Troy Baker,LEGO,,,5.9,,,6.0,6.5,6.0,6.0,6.0,5.5,5.5,7.5,6.1,,,High
-☐,2020,10,2020-10-13,Batman: Death in the Family,Interactive Short,Animated,Primary,Jensen Ackles / others,DC animated standalone,100.0,75.0,5.5,,,,8.0,8.0,7.5,7.5,7.0,8.0,8.0,7.5,,,High
-☐,2021,1,2021-01-12,Batman: Soul of the Dragon,Film,Animated,Primary,David Giuntoli,Standalone,57.0,53.0,6.1,,,,7.5,7.5,8.0,7.5,6.5,7.0,7.0,7.5,,,High
-☑,2021,6,2021-06-22,Batman: The Long Halloween – Part One,Film,Animated,Primary,Jensen Ackles,DCAMU,100.0,90.0,7.2,,,,9.0,9.0,9.0,8.5,7.0,8.5,9.0,8.0,,,High
-☑,2021,7,2021-07-27,Batman: The Long Halloween – Part Two,Film,Animated,Primary,Jensen Ackles,DCAMU,100.0,91.0,7.3,,,,9.0,9.0,9.0,8.5,7.5,9.0,9.0,8.0,,,High
-☐,2022,10,2022-10-18,Batman and Superman: Battle of the Super Sons,Film,Animated,Primary,Jack Dylan Grazer / Jack Quaid,DC standalone,88.0,86.0,7.1,,,,8.5,8.5,8.5,8.5,8.0,8.5,7.0,9.0,,,High
-☐,2023,3,2023-03-28,Batman: The Doom That Came to Gotham,Film,Animated,Primary,David Giuntoli,Standalone,100.0,57.0,6.0,,,,7.5,7.0,8.0,7.0,6.0,7.5,8.0,6.5,,,High
-☐,2023,12,2023-12-08,Merry Little Batman,Film,Animated,Primary,Luke Wilson,Standalone,96.0,80.0,5.8,,,,7.5,6.5,7.0,6.5,8.0,7.5,5.0,8.5,,,High
-☐,2025,3,2025-03-18,Batman Ninja vs. Yakuza League,Film,Anime/Animated,Primary,Koichi Yamadera / Joe Daniels,Ninjaverse,,,6.0,,,6.5,7.0,7.0,7.0,6.0,6.0,6.5,7.0,7.0,,,High
-☐,2025,9,2025-09-19,Aztec Batman: Clash of Empires,Film,Animated,Primary,Jay Hernandez,Standalone,,,6.5,,,7.0,8.0,8.0,8.0,7.0,7.5,7.0,7.5,7.0,,,High
-☑,2026,8,2026-08-25,Batman: Knightfall Part 1: Knightfall,Film,Animated,Primary,Anson Mount,Knightfall trilogy,,,,,,8.0,9.0,9.0,9.5,9.0,9.0,8.5,8.5,8.5,,,Medium
-☐,1992,9,1992-09-05,Batman: The Animated Series,TV Series,Television,Primary,Kevin Conroy,DCAU,100.0,96.0,9.0,,,,10.0,10.0,9.5,10.0,9.5,9.8,9.5,10.0,,,High
-☐,1997,9,1997-09-13,The New Batman Adventures,TV Series,Television,Primary,Kevin Conroy,DCAU,,,8.5,,,8.8,9.0,9.0,9.0,9.0,9.0,8.5,9.0,9.5,,,High
-☐,1999,1,1999-01-10,Batman Beyond,TV Series,Television,Primary,Will Friedle / Kevin Conroy,DCAU,,,8.1,,,8.5,8.5,8.5,8.5,8.5,8.5,8.0,8.5,9.0,,,High
-☐,2004,9,2004-09-11,The Batman (2004 TV),TV Series,Television,Primary,Rino Romano,The Batman,,,7.3,,,7.5,8.0,7.0,7.5,7.0,7.0,7.5,7.0,7.5,,,High
-☐,2008,11,2008-11-14,Batman: The Brave and the Bold,TV Series,Television,Primary,Diedrich Bader,Brave and the Bold,,,7.8,,,8.5,8.0,7.5,7.5,8.0,7.5,6.5,7.5,9.0,,,High
-☐,2013,7,2013-07-13,Beware the Batman,TV Series,Television,Primary,Anthony Ruivivar,Standalone,,,7.3,,,7.0,7.5,7.5,7.0,6.5,7.0,7.5,7.5,7.0,,,High
-☐,2019,4,2019-04-27,DC Super Hero Girls,TV Series,Television,Major Supporting,Keith Ferguson / others,DC Super Hero Girls,,,7.0,,,6.5,7.0,6.0,6.0,7.0,6.0,4.5,6.0,7.0,,,High
-☐,2022,1,2022-01-21,Batwheels,TV Series,Television,Primary,Ethan Hawke / others,Batwheels,,,6.8,,,6.5,7.0,6.0,6.0,7.5,6.5,4.0,6.0,7.0,,,High
-☐,2024,8,2024-08-01,Batman: Caped Crusader,TV Series,Television,Primary,Hamish Linklater,Caped Crusader,95.0,91.0,7.3,,,,9.0,9.5,9.0,9.0,7.5,8.5,9.5,8.5,,,High
-☐,2010,2,2010-02-23,Justice League: Crisis on Two Earths,Film,Animated,Major Supporting,William Baldwin / Kevin Conroy,Standalone,64.0,76.0,7.2,,,,8.0,8.0,8.0,7.5,7.0,7.5,8.0,7.5,,,High
-☐,2012,2,2012-02-28,Justice League: Doom,Film,Animated,Major Supporting,Kevin Conroy,Standalone,100.0,75.0,7.4,,,,8.5,8.5,8.5,8.0,7.0,8.0,8.5,7.5,,,High
-☐,2013,7,2013-07-30,Justice League: The Flashpoint Paradox,Film,Animated,Major Supporting,Kevin Conroy,DCAMU,100.0,92.0,7.7,,,,8.5,8.5,8.5,8.0,7.0,8.5,8.0,7.5,,,High
-☐,2014,2,2014-02-04,Justice League: War,Film,Animated,Major Supporting,Jason O'Mara,DCAMU,44.0,72.0,7.3,,,,7.5,7.5,7.5,7.0,6.5,7.5,7.0,7.0,,,High
-☐,2015,1,2015-01-27,Justice League: Throne of Atlantis,Film,Animated,Major Supporting,Jason O'Mara,DCAMU,17.0,61.0,6.6,,,,7.0,7.0,7.0,6.5,6.0,7.0,6.5,7.0,,,High
-☐,2016,3,2016-03-29,Justice League vs. Teen Titans,Film,Animated,Major Supporting,Jason O'Mara,DCAMU,67.0,70.0,6.9,,,,7.5,7.5,7.5,7.0,7.0,7.5,7.0,7.5,,,High
-☐,2017,1,2017-01-24,Justice League Dark,Film,Animated,Major Supporting,Jason O'Mara,DCAMU,76.0,74.0,7.0,,,,8.0,8.0,8.0,7.5,6.5,7.5,7.5,7.0,,,High
-☐,2017,6,2017-06-13,Justice League: Gods and Monsters,Film,Animated,Major Supporting,Michael C. Hall / others,Gods and Monsters,100.0,74.0,7.4,,,,8.0,8.0,8.0,7.5,7.0,8.0,8.0,7.5,,,High
-☐,2018,8,2018-08-07,LEGO DC Comics Super Heroes: Aquaman – Rage of Atlantis,Film,LEGO/Animated,Major Supporting,Kevin Conroy / others,LEGO,,,5.9,,,6.0,6.0,6.0,5.5,6.5,5.5,5.0,7.0,5.9,,,High
-☐,2019,4,2019-03-30,Justice League vs. the Fatal Five,Film,Animated,Major Supporting,Kevin Conroy,DCAU,100.0,84.0,6.5,,,,8.5,8.0,8.5,8.0,7.0,8.0,7.5,8.5,,,High
-☐,2019,8,2019-08-06,Teen Titans Go! vs. Teen Titans,Film,Animated,Major Supporting,Scott Menville / others,Teen Titans Go!,75.0,71.0,6.8,,,,6.5,6.0,6.0,5.5,7.0,6.0,4.0,7.5,,,High
-☐,2020,4,2020-04-07,Justice League Dark: Apokolips War,Film,Animated,Major Supporting,Jason O'Mara,DCAMU,100.0,84.0,7.7,,,,8.5,8.5,8.5,8.0,6.5,9.0,7.5,8.0,,,High
-☐,2021,10,2021-10-19,Injustice,Film,Animated,Major Supporting,Justin Hartley,Standalone,29.0,65.0,6.3,,,,6.5,7.0,7.0,6.0,4.5,6.5,6.0,6.0,,,High
-☐,2022,6,2022-06-21,DC League of Super-Pets,Film,Animated,Major Supporting,Keanu Reeves,Standalone,72.0,88.0,7.1,56.0,,,7.0,7.0,6.5,6.0,8.0,7.0,4.0,7.5,,,High
-☐,2023,6,2023-06-20,Justice League: Warworld,Film,Animated,Major Supporting,Jensen Ackles,Tomorrowverse,58.0,49.0,5.7,,,,7.0,7.0,7.0,6.5,6.0,7.0,6.5,6.5,,,High
-☐,2024,1,2024-01-23,Justice League: Crisis on Infinite Earths – Part One,Film,Animated,Major Supporting,Jensen Ackles,Tomorrowverse,50.0,45.0,5.6,,,,7.0,7.0,7.0,6.5,6.0,7.0,7.0,6.5,,,High
-☐,2024,4,2024-04-23,Justice League: Crisis on Infinite Earths – Part Two,Film,Animated,Major Supporting,Jensen Ackles,Tomorrowverse,50.0,48.0,5.8,,,,7.0,7.0,7.0,6.5,6.0,7.0,7.0,6.5,,,High
-☐,2024,7,2024-07-16,Justice League: Crisis on Infinite Earths – Part Three,Film,Animated,Major Supporting,Jensen Ackles,Tomorrowverse,60.0,53.0,5.9,,,,7.0,7.0,7.0,6.5,6.0,7.5,7.0,6.5,,,High
+☐,1943,7,1943-07-16,Batman (1943 serial),Serial,Live Action,Primary,Lewis Wilson,Columbia serial,,,6.4,,,6,6,5.5,6,5.5,4.5,5.5,5,5,,,High
+☐,1949,5,1949-05-26,Batman and Robin,Serial,Live Action,Primary,Robert Lowery,Columbia serial,,,6,,,5.8,6,5.5,5.5,5,4.5,5.5,5,5,,,High
+☐,1966,7,1966-07-30,Batman: The Movie,Film,Live Action,Primary,Adam West,Batman '66,79,62,6.5,71,,,8,6,8.5,8,8,7,6,8.5,,,High
+☐,1989,6,1989-06-23,Batman (1989),Film,Live Action,Primary,Michael Keaton,Burton/Schumacher,73,70,7.5,69,,,8,8,7.5,7,6.5,8,7.5,7.5,,,High
+☐,1992,6,1992-06-19,Batman Returns,Film,Live Action,Primary,Michael Keaton,Burton/Schumacher,81,82,7,68,,,8,8,8,7.5,7.5,8,7.5,7.5,,,High
+☐,1995,6,1995-06-16,Batman Forever,Film,Live Action,Primary,Val Kilmer,Burton/Schumacher,41,39,5.4,51,,,6,5.5,6,5.5,5.5,6,5.5,6,,,High
+☑,1997,6,1997-06-20,Batman & Robin,Film,Live Action,Primary,George Clooney,Burton/Schumacher,12,16,3.8,28,,,5,4,5,4.5,4,4.5,4,5.5,,,High
+☑,2005,6,2005-06-15,Batman Begins,Film,Live Action,Primary,Christian Bale,Nolan,85,94,8.2,70,,,9,9.5,9,9,8.5,9,9,9,,,High
+☑,2008,7,2008-07-18,The Dark Knight,Film,Live Action,Primary,Christian Bale,Nolan,94,94,9,84,,,9.8,9.8,9.5,9.5,9,9.8,9.8,9.5,,,High
+☑,2012,7,2012-07-20,The Dark Knight Rises,Film,Live Action,Primary,Christian Bale,Nolan,87,90,8.4,78,,,9,9,9,9.5,9,9.5,8.5,9.5,,,High
+☑,2016,3,2016-03-25,Batman v Superman: Dawn of Justice,Film,Live Action,Primary,Ben Affleck,DCEU,29,63,6.4,44,,,6.5,7.5,7.5,7,6,7.5,7.5,6.5,,,High
+☑,2016,8,2016-08-05,Suicide Squad,Film,Live Action,Major Supporting,Ben Affleck,DCEU,26,58,5.9,40,,,6,7,6.5,6.5,6,6,5.5,6,,,High
+☑,2017,11,2017-11-17,Justice League,Film,Live Action,Major Supporting,Ben Affleck,DCEU,39,67,6,45,,,7,8,7,7.5,7,7.5,7,7,,,High
+☑,2021,3,2021-03-18,Zack Snyder's Justice League,Film,Live Action,Major Supporting,Ben Affleck,DCEU,71,93,8,54,,,7.5,8.5,8,8,7.5,8.5,7.5,7.5,,,High
+☑,2022,3,2022-03-04,The Batman (2022),Film,Live Action,Primary,Robert Pattinson,Reeves,85,87,7.8,72,,,9,9.5,9,9,7.5,8.5,10,8,,,High
+☑,2023,6,2023-06-16,The Flash,Film,Live Action,Major Supporting,Michael Keaton / Ben Affleck,DCEU/Multiverse,63,83,6.7,56,,,7.5,7.5,7.5,7,7,7,6.5,7,,,High
+☐,1966,1,1966-01-12,Batman (1966 TV),TV Series,Television,Primary,Adam West,Batman '66,,,7.5,,,8,8.5,6.5,8.5,8,8,6,7,9,,,High
+☐,2002,9,2002-09-29,Birds of Prey,TV Series,Television,Minor/Related,Bruce Thomas / Ian Abercrombie,Standalone,,,6.4,,,6,6,5.5,6,5.5,5,4.5,4.5,5.5,,,High
+☐,2014,10,2014-10-22,Gotham,TV Series,Television,Major Supporting,David Mazouz,Gotham,,,7.8,,,7.5,8,7.5,7.5,7,7,7,7.5,8,,,High
+☐,2018,10,2018-10-12,Titans,TV Series,Television,Major Supporting,Iain Glen / others,Titans,,,7.5,,,7.5,8,7.5,7,7,7,7,6.5,7.5,,,High
+☐,2019,10,2019-10-06,Batwoman,TV Series,Television,Minor/Related,Various,Arrowverse,,,6.8,,,6.5,6,5.5,6,5.5,5,5,4.5,5.5,,,High
+☐,2023,1,2023-01-14,Gotham Knights,TV Series,Television,Minor/Related,David Miller / others,Standalone,,,5.3,,,5.5,5.5,5,5,5,4.5,4,4.5,5,,,High
+☐,1993,12,1993-12-25,Batman: Mask of the Phantasm,Film,Animated,Primary,Kevin Conroy,DCAU,98,91,7.8,54,,,9.8,9.8,9.5,9.5,9.5,9.8,9,9.8,,,High
+☐,1998,3,1998-03-17,Batman & Mr. Freeze: SubZero,Film,Animated,Primary,Kevin Conroy,DCAU,87,78,7,,,,8.5,8,8,8,8.5,8.5,7.5,8.5,,,High
+☐,2000,12,2000-12-12,Batman Beyond: Return of the Joker,Film,Animated,Primary,Will Friedle / Kevin Conroy,DCAU,92,91,7.8,,,,9.5,9.5,9,9,8.5,9.5,8.5,9,,,High
+☐,2003,10,2003-10-21,Batman: Mystery of the Batwoman,Film,Animated,Primary,Kevin Conroy,DCAU,60,48,6.6,,,,7.5,7.5,7.5,7,7,7,7.5,7.5,,,High
+☐,2005,10,2005-10-18,The Batman vs. Dracula,Film,Animated,Primary,Rino Romano,The Batman,,,6.6,,,6.5,7,6,7,6.5,6,6.5,6.5,7,,,High
+☐,2008,7,2008-07-08,Batman: Gotham Knight,Film,Animated,Primary,Kevin Conroy,Gotham Knight,75,61,6.7,,,,7.5,7,7.5,7,6.5,7.5,8,7,,,High
+☐,2009,9,2009-09-29,Superman/Batman: Public Enemies,Film,Animated,Major Supporting,Kevin Conroy,DC animated standalone,33,55,7.1,,,,7.5,7.5,7,7,6.5,7,7.5,7,,,High
+☑,2010,7,2010-07-27,Batman: Under the Red Hood,Film,Animated,Primary,Bruce Greenwood,DC animated standalone,100,92,8,,,,9.5,9.5,9.5,9,9,9.8,9.5,9.5,,,High
+☐,2010,9,2010-09-28,Superman/Batman: Apocalypse,Film,Animated,Major Supporting,Kevin Conroy,DC animated standalone,20,63,7,,,,7,7,7,6.5,6.5,7,7,7,,,High
+☐,2011,10,2011-10-18,Batman: Year One,Film,Animated,Primary,Ben McKenzie,Standalone,86,74,7.3,,,,9,9.5,8.5,9,7.5,8,9,8.5,,,High
+☑,2012,9,2012-09-25,Batman: The Dark Knight Returns – Part One,Film,Animated,Primary,Peter Weller,Standalone,100,88,7.8,,,,9.5,9.5,9.5,9.5,8,9.5,9,9.5,,,High
+☑,2013,1,2013-01-29,Batman: The Dark Knight Returns – Part Two,Film,Animated,Primary,Peter Weller,Standalone,94,92,8.3,,,,9.8,9.8,9.5,9.5,8.5,9.8,9,9.8,,,High
+☑,2013,6,2013-06-25,LEGO Batman: The Movie – DC Super Heroes Unite,Film,LEGO/Animated,Primary,Troy Baker,LEGO,75,74,5.9,,,,7,6.5,7,6,7,6.5,5.5,8,,,High
+☐,2014,5,2014-05-06,Son of Batman,Film,Animated,Primary,Jason O'Mara,DCAMU,61,58,6.6,,,,7,7,7,6.5,6,7,7,7,,,High
+☐,2014,8,2014-08-12,Batman: Assault on Arkham,Film,Animated,Primary,Kevin Conroy,DCAMU,95,87,7.3,,,,8.5,8.5,8.5,8,7,8,8.5,7.5,,,High
+☐,2015,4,2015-04-07,Batman vs. Robin,Film,Animated,Primary,Jason O'Mara,DCAMU,100,76,6.7,,,,8,8.5,8,7.5,7,8,7.5,8,,,High
+☐,2015,5,2015-05-12,Batman Unlimited: Animal Instincts,Film,Animated,Primary,Roger Craig Smith,Batman Unlimited,,,5.7,,,5.8,6,5.5,6,5.5,5,5,5.5,6,,,High
+☐,2015,9,2015-09-18,Batman Unlimited: Monster Mayhem,Film,Animated,Primary,Roger Craig Smith,Batman Unlimited,,,5.7,,,5.8,6,5.5,6,5.5,5,5,5.5,6,,,High
+☐,2016,1,2016-01-20,Batman: Bad Blood,Film,Animated,Primary,Jason O'Mara,DCAMU,100,72,6.7,,,,8,8,8,7.5,7,8,7.5,7.5,,,High
+☑,2016,7,2016-07-25,Batman: The Killing Joke,Film,Animated,Primary,Kevin Conroy,Standalone,39,36,6.4,48,,,7,7,8,7.5,5.5,7,8,6.5,,,High
+☐,2016,9,2016-09-13,Batman Unlimited: Mechs vs. Mutants,Film,Animated,Primary,Roger Craig Smith,Batman Unlimited,,,5.7,,,5.8,5.5,5,5.5,5,5,5,5.5,5.5,,,High
+☐,2016,11,2016-11-01,Batman: Return of the Caped Crusaders,Film,Animated,Primary,Adam West,Batman '66,94,75,6.7,,,,8.5,7,8.5,8,8.5,7.5,6,9,,,High
+☑,2017,2,2017-02-10,The LEGO Batman Movie,Film,LEGO/Animated,Primary,Will Arnett,LEGO,90,81,7.3,75,,,8.5,7.5,7.5,7,8,7.5,6,9,,,High
+☐,2017,8,2017-08-14,Batman and Harley Quinn,Film,Animated,Primary,Kevin Conroy,DCAU,48,42,5.9,,,,6.5,6,6.5,6,5.5,6,6.5,7,,,High
+☐,2017,10,2017-10-17,Batman vs. Two-Face,Film,Animated,Primary,Adam West,Batman '66,100,69,6.1,,,,8,7,8,7.5,8,7.5,6,8.5,,,High
+☐,2018,2,2018-02-06,Scooby-Doo and Batman: The Brave and the Bold,Film,Animated,Major Supporting,Diedrich Bader,Brave and the Bold,78,70,6.5,,,,7.5,7,7,6.5,7,6.5,6.5,8,,,High
+☑,2018,2,2018-02-06,Batman: Gotham by Gaslight,Film,Animated,Primary,Bruce Greenwood,Standalone,75,66,6.7,,,,8,8,8.5,8,6.5,7.5,8.5,7,,,High
+☐,2018,10,2018-10-02,Batman Ninja,Film,Anime/Animated,Primary,Roger Craig Smith,Ninjaverse,80,55,5.6,,,6.5,7,7,7,6,6,6.5,7,7,,,High
+☐,2019,5,2019-05-14,Batman vs. Teenage Mutant Ninja Turtles,Film,Animated,Primary,Troy Baker,Standalone,100,83,7,,,,8,8,8,7.5,7,7.5,7.5,7.5,,,High
+☑,2019,7,2019-07-20,Batman: Hush,Film,Animated,Primary,Jason O'Mara,DCAMU,94,74,6.9,,,,8,8,8,7.5,7,7.5,8.5,7.5,,,High
+☐,2019,10,2019-10-01,LEGO DC Batman: Family Matters,Film,LEGO/Animated,Primary,Troy Baker,LEGO,,,5.9,,,6,6.5,6,6,6,5.5,5.5,7.5,6.1,,,High
+☐,2020,10,2020-10-13,Batman: Death in the Family,Interactive Short,Animated,Primary,Jensen Ackles / others,DC animated standalone,100,75,5.5,,,,8,8,7.5,7.5,7,8,8,7.5,,,High
+☐,2021,1,2021-01-12,Batman: Soul of the Dragon,Film,Animated,Primary,David Giuntoli,Standalone,57,53,6.1,,,,7.5,7.5,8,7.5,6.5,7,7,7.5,,,High
+☑,2021,6,2021-06-22,Batman: The Long Halloween – Part One,Film,Animated,Primary,Jensen Ackles,DCAMU,100,90,7.2,,,,9,9,9,8.5,7,8.5,9,8,,,High
+☑,2021,7,2021-07-27,Batman: The Long Halloween – Part Two,Film,Animated,Primary,Jensen Ackles,DCAMU,100,91,7.3,,,,9,9,9,8.5,7.5,9,9,8,,,High
+☐,2022,10,2022-10-18,Batman and Superman: Battle of the Super Sons,Film,Animated,Primary,Jack Dylan Grazer / Jack Quaid,DC standalone,88,86,7.1,,,,8.5,8.5,8.5,8.5,8,8.5,7,9,,,High
+☐,2023,3,2023-03-28,Batman: The Doom That Came to Gotham,Film,Animated,Primary,David Giuntoli,Standalone,100,57,6,,,,7.5,7,8,7,6,7.5,8,6.5,,,High
+☐,2023,12,2023-12-08,Merry Little Batman,Film,Animated,Primary,Luke Wilson,Standalone,96,80,5.8,,,,7.5,6.5,7,6.5,8,7.5,5,8.5,,,High
+☐,2025,3,2025-03-18,Batman Ninja vs. Yakuza League,Film,Anime/Animated,Primary,Koichi Yamadera / Joe Daniels,Ninjaverse,,,6,,,6.5,7,7,7,6,6,6.5,7,7,,,High
+☐,2025,9,2025-09-19,Aztec Batman: Clash of Empires,Film,Animated,Primary,Jay Hernandez,Standalone,,,6.5,,,7,8,8,8,7,7.5,7,7.5,7,,,High
+☑,2026,8,2026-08-25,Batman: Knightfall Part 1: Knightfall,Film,Animated,Primary,Anson Mount,Knightfall trilogy,,,,,,8,9,9,9.5,9,9,8.5,8.5,8.5,,,Medium
+☐,1992,9,1992-09-05,Batman: The Animated Series,TV Series,Television,Primary,Kevin Conroy,DCAU,100,96,9,,,,10,10,9.5,10,9.5,9.8,9.5,10,,,High
+☐,1997,9,1997-09-13,The New Batman Adventures,TV Series,Television,Primary,Kevin Conroy,DCAU,,,8.5,,,8.8,9,9,9,9,9,8.5,9,9.5,,,High
+☐,1999,1,1999-01-10,Batman Beyond,TV Series,Television,Primary,Will Friedle / Kevin Conroy,DCAU,,,8.1,,,8.5,8.5,8.5,8.5,8.5,8.5,8,8.5,9,,,High
+☐,2004,9,2004-09-11,The Batman (2004 TV),TV Series,Television,Primary,Rino Romano,The Batman,,,7.3,,,7.5,8,7,7.5,7,7,7.5,7,7.5,,,High
+☐,2008,11,2008-11-14,Batman: The Brave and the Bold,TV Series,Television,Primary,Diedrich Bader,Brave and the Bold,,,7.8,,,8.5,8,7.5,7.5,8,7.5,6.5,7.5,9,,,High
+☐,2013,7,2013-07-13,Beware the Batman,TV Series,Television,Primary,Anthony Ruivivar,Standalone,,,7.3,,,7,7.5,7.5,7,6.5,7,7.5,7.5,7,,,High
+☐,2019,4,2019-04-27,DC Super Hero Girls,TV Series,Television,Major Supporting,Keith Ferguson / others,DC Super Hero Girls,,,7,,,6.5,7,6,6,7,6,4.5,6,7,,,High
+☐,2022,1,2022-01-21,Batwheels,TV Series,Television,Primary,Ethan Hawke / others,Batwheels,,,6.8,,,6.5,7,6,6,7.5,6.5,4,6,7,,,High
+☐,2024,8,2024-08-01,Batman: Caped Crusader,TV Series,Television,Primary,Hamish Linklater,Caped Crusader,95,91,7.3,,,,9,9.5,9,9,7.5,8.5,9.5,8.5,,,High
+☐,2010,2,2010-02-23,Justice League: Crisis on Two Earths,Film,Animated,Major Supporting,William Baldwin / Kevin Conroy,Standalone,64,76,7.2,,,,8,8,8,7.5,7,7.5,8,7.5,,,High
+☐,2012,2,2012-02-28,Justice League: Doom,Film,Animated,Major Supporting,Kevin Conroy,Standalone,100,75,7.4,,,,8.5,8.5,8.5,8,7,8,8.5,7.5,,,High
+☐,2013,7,2013-07-30,Justice League: The Flashpoint Paradox,Film,Animated,Major Supporting,Kevin Conroy,DCAMU,100,92,7.7,,,,8.5,8.5,8.5,8,7,8.5,8,7.5,,,High
+☐,2014,2,2014-02-04,Justice League: War,Film,Animated,Major Supporting,Jason O'Mara,DCAMU,44,72,7.3,,,,7.5,7.5,7.5,7,6.5,7.5,7,7,,,High
+☐,2015,1,2015-01-27,Justice League: Throne of Atlantis,Film,Animated,Major Supporting,Jason O'Mara,DCAMU,17,61,6.6,,,,7,7,7,6.5,6,7,6.5,7,,,High
+☐,2016,3,2016-03-29,Justice League vs. Teen Titans,Film,Animated,Major Supporting,Jason O'Mara,DCAMU,67,70,6.9,,,,7.5,7.5,7.5,7,7,7.5,7,7.5,,,High
+☐,2017,1,2017-01-24,Justice League Dark,Film,Animated,Major Supporting,Jason O'Mara,DCAMU,76,74,7,,,,8,8,8,7.5,6.5,7.5,7.5,7,,,High
+☐,2017,6,2017-06-13,Justice League: Gods and Monsters,Film,Animated,Major Supporting,Michael C. Hall / others,Gods and Monsters,100,74,7.4,,,,8,8,8,7.5,7,8,8,7.5,,,High
+☐,2018,8,2018-08-07,LEGO DC Comics Super Heroes: Aquaman – Rage of Atlantis,Film,LEGO/Animated,Major Supporting,Kevin Conroy / others,LEGO,,,5.9,,,6,6,6,5.5,6.5,5.5,5,7,5.9,,,High
+☐,2019,4,2019-03-30,Justice League vs. the Fatal Five,Film,Animated,Major Supporting,Kevin Conroy,DCAU,100,84,6.5,,,,8.5,8,8.5,8,7,8,7.5,8.5,,,High
+☐,2019,8,2019-08-06,Teen Titans Go! vs. Teen Titans,Film,Animated,Major Supporting,Scott Menville / others,Teen Titans Go!,75,71,6.8,,,,6.5,6,6,5.5,7,6,4,7.5,,,High
+☐,2020,4,2020-04-07,Justice League Dark: Apokolips War,Film,Animated,Major Supporting,Jason O'Mara,DCAMU,100,84,7.7,,,,8.5,8.5,8.5,8,6.5,9,7.5,8,,,High
+☐,2021,10,2021-10-19,Injustice,Film,Animated,Major Supporting,Justin Hartley,Standalone,29,65,6.3,,,,6.5,7,7,6,4.5,6.5,6,6,,,High
+☐,2022,6,2022-06-21,DC League of Super-Pets,Film,Animated,Major Supporting,Keanu Reeves,Standalone,72,88,7.1,56,,,7,7,6.5,6,8,7,4,7.5,,,High
+☐,2023,6,2023-06-20,Justice League: Warworld,Film,Animated,Major Supporting,Jensen Ackles,Tomorrowverse,58,49,5.7,,,,7,7,7,6.5,6,7,6.5,6.5,,,High
+☐,2024,1,2024-01-23,Justice League: Crisis on Infinite Earths – Part One,Film,Animated,Major Supporting,Jensen Ackles,Tomorrowverse,50,45,5.6,,,,7,7,7,6.5,6,7,7,6.5,,,High
+☐,2024,4,2024-04-23,Justice League: Crisis on Infinite Earths – Part Two,Film,Animated,Major Supporting,Jensen Ackles,Tomorrowverse,50,48,5.8,,,,7,7,7,6.5,6,7,7,6.5,,,High
+☐,2024,7,2024-07-16,Justice League: Crisis on Infinite Earths – Part Three,Film,Animated,Major Supporting,Jensen Ackles,Tomorrowverse,60,53,5.9,,,,7,7,7,6.5,6,7.5,7,6.5,,,High
