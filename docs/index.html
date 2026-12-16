@@ -1,54 +1,60 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Knight-Watch</title>
 <style>
-:root{--bg:#080a0d;--pn:rgba(16,21,27,.9);--ln:#1b2733;--ink:#d8dee6;--mut:#7d8794;--am:#c6a15b;--cy:#4c78a8;--rd:#9b4b4b;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
-*{box-sizing:border-box}body{margin:0;color:var(--ink);font:14px system-ui,sans-serif;background-color:var(--bg);background-image:linear-gradient(rgba(76,120,168,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(76,120,168,.035) 1px,transparent 1px);background-size:100% 32px,32px 100%;min-height:100vh}
-body:after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(transparent 0 2px,rgba(0,0,0,.18) 3px);z-index:9}
-header{position:relative;overflow:hidden;min-height:160px;border-bottom:1px solid var(--am);box-shadow:0 2px 24px rgba(198,161,91,.18);background:linear-gradient(#070b10,#0b121a)}
+:root{--bg:#05080c;--pn:rgba(10,17,24,.92);--ln:#172733;--ink:#dce8ef;--mut:#718694;--am:#2bd3ff;--cy:#a8f4ff;--rd:#ff5c5c;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:14px system-ui,sans-serif;background-color:var(--bg);background-image:linear-gradient(rgba(43,211,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(43,211,255,.035) 1px,transparent 1px);background-size:100% 32px,32px 100%;min-height:100vh}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(transparent 0 2px,rgba(0,0,0,.08) 3px);z-index:9}
+header{position:relative;overflow:hidden;min-height:160px;border-bottom:1px solid var(--am);box-shadow:0 2px 24px rgba(43,211,255,.18);background:linear-gradient(#05080c,#0a1118)}
 #sky{position:absolute;inset:0;width:100%;height:100%}.top,nav{position:relative;z-index:2}
 .top{display:flex;justify-content:space-between;align-items:center;padding:16px 22px 4px;flex-wrap:wrap;gap:10px}
-h1{margin:0;font:700 26px var(--mono);letter-spacing:.3em;color:var(--am);text-shadow:0 0 14px rgba(198,161,91,.55)}.sub{font:11px var(--mono);color:var(--cy);letter-spacing:.2em;margin-top:2px}
+h1{margin:0;font:700 26px var(--mono);letter-spacing:.3em;color:var(--am);text-shadow:0 0 14px rgba(43,211,255,.55)}.sub{font:11px var(--mono);color:var(--cy);letter-spacing:.2em;margin-top:2px}
 #hud{display:flex;gap:10px;margin-right:230px}.tile{font:11px var(--mono);color:var(--mut);border:1px solid var(--ln);background:rgba(5,7,10,.7);padding:6px 10px;min-width:92px}.tile b{display:block;font-size:20px;color:var(--cy)}
 @media(max-width:900px){#hud{margin-right:0}}
 nav{padding:34px 18px 0;display:flex;gap:4px}nav button{font:12px var(--mono);letter-spacing:.15em;text-transform:uppercase;background:rgba(5,7,10,.75);border:1px solid var(--ln);border-bottom:0;color:var(--mut);padding:8px 16px;cursor:pointer;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 100%,0 100%)}
-nav button.on{color:#05070a;background:var(--am);border-color:var(--am)}
+nav button.on{color:#05080c;background:var(--am);border-color:var(--am)}
 #ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:14px 22px 0}
-input,select{background:#0a1118;border:1px solid var(--ln);color:var(--ink);padding:7px 10px;font:12px var(--mono);outline:0}input:focus,select:focus{border-color:var(--cy);box-shadow:0 0 8px rgba(76,120,168,.4)}input{width:240px}
+input,select{background:#0a1118;border:1px solid var(--ln);color:var(--ink);padding:7px 10px;font:12px var(--mono);outline:0}input:focus,select:focus{border-color:var(--cy);box-shadow:0 0 8px rgba(43,211,255,.4)}input{width:240px}
 .chip,.go{font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--ln);background:#0a1118;color:var(--mut);padding:7px 11px;cursor:pointer}
-.chip.on{color:var(--c);border-color:var(--c);box-shadow:inset 0 0 8px -3px var(--c)}.go{color:#05070a;background:var(--am);border-color:var(--am);font-weight:700}.go:hover{box-shadow:0 0 14px var(--am)}
+.chip.on{color:var(--c);border-color:var(--c);box-shadow:inset 0 0 8px -3px var(--c)}.go{color:#05080c;background:var(--am);border-color:var(--am);font-weight:700}.go:hover{box-shadow:0 0 14px var(--am)}
 main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;padding:14px 22px 30px}@media(max-width:960px){main{grid-template-columns:1fr}}
-.card{position:relative;background:var(--pn);border:1px solid rgba(76,120,168,.16);border-left:3px solid var(--am);padding:14px;margin-bottom:16px;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%)}
+.card{position:relative;background:var(--pn);border:1px solid rgba(43,211,255,.34);border-left:3px solid var(--am);padding:14px;margin-bottom:16px;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%)}
 h2{margin:0 0 6px;font:12px var(--mono);color:var(--am);letter-spacing:.2em;text-transform:uppercase}.mut{color:var(--mut);font-size:12px}
 svg{display:block;width:100%;height:auto}text{fill:var(--mut);font:10px var(--mono)}.axis path,.axis line{stroke:var(--ln)}
 circle.dot{cursor:pointer;transition:opacity .25s}circle.sel{filter:drop-shadow(0 0 7px var(--am))}
 .scroll{max-height:640px;overflow:auto}table{border-collapse:collapse;width:100%;font-size:12px}
 th{position:sticky;top:0;background:#0a1118;color:var(--mut);font:10px var(--mono);cursor:pointer;padding:6px 3px}th.on{color:var(--am)}
 td{padding:2px 1px;text-align:center;font:600 11px var(--mono)}td.t{text-align:left;color:var(--ink);font:12px system-ui;padding:2px 10px 2px 2px;cursor:pointer;white-space:nowrap}tr:hover td.t{color:var(--am)}
-#tip{position:fixed;z-index:10;pointer-events:none;background:#05070a;border:1px solid var(--cy);padding:6px 9px;font:11px var(--mono);display:none;box-shadow:0 0 12px rgba(76,120,168,.4)}
+#tip{position:fixed;z-index:10;pointer-events:none;background:#05080c;border:1px solid var(--cy);padding:6px 9px;font:11px var(--mono);display:none;box-shadow:0 0 12px rgba(43,211,255,.4)}
 .why{display:inline-block;font:10px var(--mono);color:var(--cy);border:1px solid var(--cy);padding:2px 6px;margin:8px 0;letter-spacing:.05em}
 ol{padding-left:20px;margin:0}li{margin:6px 0;cursor:pointer}li:hover{color:var(--am)}.k{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px}
-textarea{width:100%;height:70px;margin-top:8px;background:#0a1118;border:1px solid var(--ln);color:var(--ink);font:12px var(--mono)}.mono{font-family:var(--mono)}polygon.s{filter:drop-shadow(0 0 5px rgba(198,161,91,.6))}
+textarea{width:100%;height:70px;margin-top:8px;background:#0a1118;border:1px solid var(--ln);color:var(--ink);font:12px var(--mono)}.mono{font-family:var(--mono)}polygon.s{filter:drop-shadow(0 0 5px rgba(43,211,255,.6))}
+.card:after{content:"";position:absolute;right:8px;bottom:8px;width:12px;height:12px;border:solid var(--am);border-width:0 1px 1px 0;opacity:.7}
+h1 a{color:inherit;text-decoration:none}.ret{transform-box:fill-box;transform-origin:center;animation:rot 5s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}
+#ab{position:absolute;top:12px;right:14px;z-index:5;width:28px;height:28px;border-radius:50%;border:1px solid var(--am);background:rgba(5,8,12,.8);color:var(--am);font:700 14px var(--mono);cursor:pointer}#ab:hover{box-shadow:0 0 12px var(--am)}
+#about{position:fixed;inset:0;z-index:20;background:rgba(2,4,6,.82);display:flex;align-items:center;justify-content:center}#about[hidden]{display:none}.box{max-width:460px;margin:20px;background:#0a1118;border:1px solid var(--am);border-left:3px solid var(--am);padding:22px;box-shadow:0 0 30px rgba(43,211,255,.25)}.box a{color:var(--cy)}
 @keyframes fl{50%{opacity:.25}}
 </style></head><body>
 <header><svg id="sky" viewBox="0 0 1200 140" preserveAspectRatio="xMidYMax slice"></svg>
-<div class="top"><div><h1>KNIGHT·WATCH</h1><div class="sub">BATCOMPUTER // WAYNE ENTERPRISES · APPLIED SCIENCES</div></div><div id="hud"></div></div>
+<div class="top"><div><h1><a id="home" href="./">KNIGHT·WATCH</a></h1><div class="sub">BATCOMPUTER // WAYNE ENTERPRISES · APPLIED SCIENCES</div></div><div id="hud"></div></div>
+<button id="ab" aria-label="About" title="About">i</button>
 <nav id="nav"><button data-v="archive" class="on">Archive</button><button data-v="compass">Compass</button><button data-v="matrix">Matrix</button><button data-v="time">Across time</button><button data-v="compare">DNA</button><button data-v="mine">Your Batman</button></nav></header>
 <div id="ctl"><input id="q" type="search" placeholder="Search title, actor, universe  ( / )"><span id="chips"></span><select id="fam"></select><button class="go" id="pk">Tonight's pick</button></div>
 <main><div class="card"><h2 id="vt"></h2><div class="mut" id="vh" style="margin-bottom:8px"></div><div id="stage"></div></div>
-<aside><div class="card" id="panel"></div><div class="card"><h2>Next up</h2><ol id="next"></ol></div></aside></main><div id="tip"></div>
+<aside><div class="card" id="panel"></div><div class="card"><h2>Next up</h2><ol id="next"></ol></div></aside></main><div id="tip"></div><div id="about" hidden><div class="box"><h2>Knight-Watch</h2><p>An interactive archive of Batman across film and television: a timeline, a character Compass, a trait Matrix and your own viewing history. Scores are personal analysis; ratings come from public sources.</p>
+<p class="mono" style="color:var(--mut)">© 2026 Eyob Ghiday. All rights reserved.</p><p><a href="https://github.com/eyobghiday/knight-watch" target="_blank" rel="noopener">github.com/eyobghiday/knight-watch</a></p><button class="go" onclick="about.hidden=true">Close</button></div></div>
 <script src="vendor/d3.min.js"></script>
 <script>
 const TR=["Moral","Justice","Stoic","Patience","Mercy","Sacrifice","Detective","Humanity"],BAT="M50 6L54 12L60 11C68 8 80 9 92 18C86 17 80 18 77 23C74 20 70 20 67 23C63 21 58 24 56 31L53 24L50 36L47 24L44 31C42 24 37 21 33 23C30 20 26 20 23 23C20 18 14 17 8 18C20 9 32 8 40 11L46 12Z";
-const CAT={L:["Live action","#c6a15b"],A:["Animated","#4c78a8"],T:["TV","#9aa7b8"]},ck=d=>d.category.includes("Live")?"L":d.category==="Television"?"T":"A",col=d=>CAT[ck(d)][1];
+const CAT={L:["Live action","#f2b53b"],A:["Animated","#2bd3ff"],T:["TV","#4fe0aa"]},ck=d=>d.category.includes("Live")?"L":d.category==="Television"?"T":"A",col=d=>CAT[ck(d)][1];
 const O=Object.assign({on:[],off:[],r:{},n:{}},JSON.parse(localStorage.getItem("kw2")||"{}")),F={c:new Set("LAT"),fam:"all",q:""};
 let D,sel,view="archive",sk="priority";const f1=x=>x==null?"—":x.toFixed(1),seen=d=>O.on.includes(d.id)||(d.watched&&!O.off.includes(d.id)),
 ok=d=>F.c.has(ck(d))&&(F.fam==="all"||d.family===F.fam)&&(!F.q||(d.title+d.actor+d.universe).toLowerCase().includes(F.q));
 (function(){const s=d3.select("#sky");let r=7;const R=()=>(r=r*16807%2147483647)/2147483647;
-s.append("defs").html('<linearGradient id="bm" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#c6a15b" stop-opacity=".5"/><stop offset="1" stop-color="#c6a15b" stop-opacity="0"/></linearGradient>');
+s.append("defs").html('<linearGradient id="bm" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2bd3ff" stop-opacity=".5"/><stop offset="1" stop-color="#2bd3ff" stop-opacity="0"/></linearGradient>');
 s.append("polygon").attr("points","1030,140 968,56 1102,56").attr("fill","url(#bm)");
-s.append("ellipse").attr("cx",1035).attr("cy",50).attr("rx",58).attr("ry",26).attr("fill","#c6a15b").style("filter","drop-shadow(0 0 14px #c6a15b)");
-s.append("path").attr("d",BAT).attr("transform","translate(993,33) scale(.84)").attr("fill","#05070a");
+s.append("ellipse").attr("cx",1035).attr("cy",50).attr("rx",58).attr("ry",26).attr("fill","#a8f4ff").style("filter","drop-shadow(0 0 16px #2bd3ff)");
+s.append("path").attr("d",BAT).attr("transform","translate(993,33) scale(.84)").attr("fill","#05080c");
 for(let x=0;x<1200;){const w=16+R()*32,h=18+R()*62,g=s.append("g");g.append("rect").attr("x",x).attr("y",140-h).attr("width",w).attr("height",h).attr("fill","#070c12");
-for(let i=0;i<w*h/90;i++)if(R()>.55)g.append("rect").attr("x",x+3+R()*(w-8)).attr("y",140-h+4+R()*(h-8)).attr("width",2).attr("height",3).attr("fill","#c6a15b").attr("opacity",.55).style("animation",R()>.8?`fl ${2+R()*4}s infinite`:null);x+=w+2}})();
+for(let i=0;i<w*h/90;i++)if(R()>.55)g.append("rect").attr("x",x+3+R()*(w-8)).attr("y",140-h+4+R()*(h-8)).attr("width",2).attr("height",3).attr("fill","#f2b53b").attr("opacity",.55).style("animation",R()>.8?`fl ${2+R()*4}s infinite`:null);x+=w+2}})();
 fetch("data/batman.json").then(r=>r.json()).then(j=>{D=j.titles;sel=D.find(d=>d.priority_rank===1);
 d3.select("#chips").selectAll("button").data(Object.entries(CAT)).join("button").attr("class","chip on").style("--c",d=>d[1][1]).text(d=>d[1][0]).on("click",function(e,d){F.c.has(d[0])?F.c.delete(d[0]):F.c.add(d[0]);this.classList.toggle("on");style()});
 d3.select("#fam").selectAll("option").data(["all",...new Set(D.map(d=>d.family))]).join("option").text(d=>d==="all"?"All universes":d).attr("value",d=>d).on("change",null);
@@ -56,58 +62,71 @@ fam.onchange=()=>{F.fam=fam.value;style()};go("archive")});
 q.oninput=()=>{F.q=q.value.trim().toLowerCase();style()};addEventListener("keydown",e=>{if(e.key==="/"&&document.activeElement!==q){e.preventDefault();q.focus()}});
 nav.onclick=e=>e.target.dataset.v&&go(e.target.dataset.v);pk.onclick=()=>{const c=D.filter(d=>!seen(d)&&ok(d)).sort((a,b)=>b.priority-a.priority).slice(0,15);if(!c.length)return;let n=0;
 const t=setInterval(()=>{sel=c[Math.random()*c.length|0];refresh();if(++n>14){clearInterval(t);const w=c.map(d=>d.priority**6);let r=Math.random()*d3.sum(w),i=0;while((r-=w[i])>0)i++;sel=c[i];refresh()}},70)};
+ab.onclick=()=>about.hidden=false;about.onclick=e=>{if(e.target===about)about.hidden=true};addEventListener("keydown",e=>{if(e.key==="Escape")about.hidden=true});
+home.onclick=e=>{if(e.metaKey||e.ctrlKey)return;e.preventDefault();F.c=new Set("LAT");F.fam="all";F.q="";q.value="";fam.value="all";document.querySelectorAll("#chips .chip").forEach(b=>b.classList.add("on"));sk="priority";sel=D.find(d=>d.priority_rank===1);scrollTo(0,0);go("archive")};
 function go(v){view=v;document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.v===v));draw();refresh()}
 function refresh(){style();side()}function pick(d){sel=d;refresh()}
 function toggle(){const i=sel.id;if(seen(sel)){O.on=O.on.filter(x=>x!==i);if(sel.watched)O.off.push(i)}else{O.off=O.off.filter(x=>x!==i);O.on.push(i)}localStorage.setItem("kw2",JSON.stringify(O));refresh()}
-function style(){const op=d=>!ok(d)?.07:seen(d)?.32:.95;d3.selectAll("circle.dot").attr("opacity",op).attr("stroke",d=>d===sel?"#fff":"#05070a").attr("stroke-width",d=>d===sel?2.5:1).classed("sel",d=>d===sel).filter(d=>d===sel).raise();
-d3.selectAll(".scroll tbody tr").style("opacity",d=>!ok(d)?.15:seen(d)?.4:1).style("outline",d=>d===sel?"1px solid #c6a15b":null);hud()}
+function style(){const op=d=>!ok(d)?.07:seen(d)?.32:.95;d3.selectAll("circle.dot").attr("opacity",op).attr("stroke",d=>d===sel?"#fff":"#05080c").attr("stroke-width",d=>d===sel?2.5:1).classed("sel",d=>d===sel).filter(d=>d===sel).raise();
+d3.selectAll(".scroll tbody tr").style("opacity",d=>!ok(d)?.15:seen(d)?.4:1).style("outline",d=>d===sel?"1px solid #2bd3ff":null);if(RP&&sel)RP(sel);hud()}
 function hud(){const w=D.filter(seen).length,n=D.length;document.getElementById("hud").innerHTML=`<div class="tile">TITLES<b>${n}</b></div><div class="tile">WATCHED<b>${w}</b></div><div class="tile">COMPLETE<b>${Math.round(100*w/n)}%</b></div>`}
 function draw(){const T={archive:["Archive","Every title by year. Height = watch priority. Click a dot to open its case file."],compass:["Compass","Vengeance ↔ Justice across, Symbol ↔ Humanity up. Axes auto-zoom; ties are nudged apart."],matrix:["Matrix","90 titles × 8 traits. Click a column to sort by what you're in the mood for."],
 time:["Batman across time","Pick a trait and watch Batman change from 1943 to now. Line = yearly average."],compare:["Batman DNA","Compare two Batmen: each actor's average trait profile across all their titles."],mine:["Your Batman","Built from your ratings (or watched titles): who you resemble and what to watch next."]}[view];
-vt.textContent=T[0];vh.textContent=T[1];const s=d3.select("#stage").html("");({archive,compass,matrix,time,compare,mine})[view](s)}
+vt.textContent=T[0];vh.textContent=T[1];const s=d3.select("#stage").html("");RP=null;({archive,compass,matrix,time,compare,mine})[view](s)}
 function dots(g,x,y,r){g.selectAll("circle").data(D).join("circle").attr("class","dot").attr("cx",x).attr("cy",y).attr("fill",col).attr("r",0).on("click",(e,d)=>pick(d))
-.on("mousemove",(e,d)=>{tip.style.display="block";tip.style.left=e.clientX+14+"px";tip.style.top=e.clientY+14+"px";tip.innerHTML=`<b style="color:#c6a15b">${d.title}</b><br>${d.year} · ${d.actor||"—"}<br>PRIORITY ${f1(d.priority)}`}).on("mouseleave",()=>tip.style.display="none")
+.on("mousemove",(e,d)=>{tip.style.display="block";tip.style.left=e.clientX+14+"px";tip.style.top=e.clientY+14+"px";tip.innerHTML=`<b style="color:#2bd3ff">${d.title}</b><br>${d.year} · ${d.actor||"—"}<br>PRIORITY ${f1(d.priority)}`}).on("mouseleave",()=>tip.style.display="none")
 .transition().delay((d,i)=>i*7).duration(450).attr("r",r)}
 function archive(s){const w=960,h=380,m={l:90,r:20,t:10,b:28},ln=d=>"LAT".indexOf(ck(d))===0?0:ck(d)==="T"?2:1,x=d3.scaleLinear([1940,2028],[m.l,w-m.r]),lh=(h-m.t-m.b)/3,y=d3.scaleLinear([4,10],[lh-8,8]);
-const v=s.append("svg").attr("viewBox",`0 0 ${w} ${h}`);["Live action","Animated","Television"].forEach((n,i)=>{v.append("rect").attr("x",m.l).attr("y",m.t+i*lh).attr("width",w-m.l-m.r).attr("height",lh-4).attr("fill","#0a1118").attr("stroke","#1b2733");v.append("text").attr("x",8).attr("y",m.t+i*lh+lh/2).text(n.toUpperCase())});
+const v=s.append("svg").attr("viewBox",`0 0 ${w} ${h}`);["Live action","Animated","Television"].forEach((n,i)=>{v.append("rect").attr("x",m.l).attr("y",m.t+i*lh).attr("width",w-m.l-m.r).attr("height",lh-4).attr("fill","#0a1118").attr("stroke","#172733");v.append("text").attr("x",8).attr("y",m.t+i*lh+lh/2).text(n.toUpperCase())});
 v.append("g").attr("class","axis").attr("transform",`translate(0,${h-m.b})`).call(d3.axisBottom(x).tickFormat(d3.format("d")).ticks(9));
 dots(v.append("g"),d=>x(+d.year),d=>m.t+ln(d)*lh+y(d.priority),d=>3+Math.max(0,d.priority-5)*.8);
-v.append("rect").attr("y",m.t).attr("width",2).attr("height",h-m.t-m.b).attr("fill","#4c78a8").attr("opacity",.8).style("filter","drop-shadow(0 0 6px #4c78a8)").attr("x",m.l).transition().duration(1800).ease(d3.easeLinear).attr("x",w-m.r).remove()}
+v.append("rect").attr("y",m.t).attr("width",2).attr("height",h-m.t-m.b).attr("fill","#f2b53b").attr("opacity",.8).style("filter","drop-shadow(0 0 6px #f2b53b)").attr("x",m.l).transition().duration(1800).ease(d3.easeLinear).attr("x",w-m.r).remove()}
 function compass(s){const w=960,h=560,m=50,j=i=>((i*9301%97)/97-.5)*.28,xs=d=>d.traits.Justice+j(d.id),ys=d=>d.traits.Humanity+j(d.id*7),pad=(a)=>a.map((v,i)=>v+(i?.3:-.3));
 const x=d3.scaleLinear(pad(d3.extent(D,xs)),[m,w-m]),y=d3.scaleLinear(pad(d3.extent(D,ys)),[h-m,m]),mx=x(d3.median(D,xs)),my=y(d3.median(D,ys)),v=s.append("svg").attr("viewBox",`0 0 ${w} ${h}`);
-[[m,m,mx,my,"THE WOUNDED MAN"],[mx,m,w-m,my,"THE GUARDIAN"],[m,my,mx,h-m,"THE VENGEANCE"],[mx,my,w-m,h-m,"THE SYMBOL"]].forEach((q,i)=>{v.append("rect").attr("x",q[0]).attr("y",q[1]).attr("width",q[2]-q[0]).attr("height",q[3]-q[1]).attr("fill",["#4c78a8","#c6a15b","#9b4b4b","#9aa7b8"][i]).attr("opacity",.045);
+[[m,m,mx,my,"THE WOUNDED MAN"],[mx,m,w-m,my,"THE GUARDIAN"],[m,my,mx,h-m,"THE VENGEANCE"],[mx,my,w-m,h-m,"THE SYMBOL"]].forEach((q,i)=>{v.append("rect").attr("x",q[0]).attr("y",q[1]).attr("width",q[2]-q[0]).attr("height",q[3]-q[1]).attr("fill",["#14b6ea","#4fe0aa","#ff5c5c","#f2b53b"][i]).attr("opacity",.15);
 v.append("text").attr("x",i%2?q[2]-8:q[0]+8).attr("y",i<2?q[1]+18:q[3]-10).attr("text-anchor",i%2?"end":"start").attr("opacity",.7).text(q[4])});
-v.append("line").attr("x1",mx).attr("x2",mx).attr("y1",m).attr("y2",h-m).attr("stroke","#243444");v.append("line").attr("y1",my).attr("y2",my).attr("x1",m).attr("x2",w-m).attr("stroke","#243444");
+v.append("line").attr("x1",mx).attr("x2",mx).attr("y1",m).attr("y2",h-m).attr("stroke","#1f3646");v.append("line").attr("y1",my).attr("y2",my).attr("x1",m).attr("x2",w-m).attr("stroke","#1f3646");
+v.append("defs").html(`<clipPath id="cc"><rect x="${m}" y="${m}" width="${w-2*m}" height="${h-2*m}"/></clipPath>`);
+[45,95,150,215].forEach(r=>v.append("circle").attr("cx",mx).attr("cy",my).attr("r",r).attr("fill","none").attr("stroke","#1a86a8").attr("stroke-opacity",.6).attr("clip-path","url(#cc)"));
+x.ticks(12).forEach(t=>v.append("line").attr("x1",x(t)).attr("x2",x(t)).attr("y1",my-4).attr("y2",my+4).attr("stroke","#2bd3ff").attr("opacity",.7));
+y.ticks(10).forEach(t=>v.append("line").attr("y1",y(t)).attr("y2",y(t)).attr("x1",mx-4).attr("x2",mx+4).attr("stroke","#2bd3ff").attr("opacity",.7));
+[[m,m,1,1],[w-m,m,-1,1],[m,h-m,1,-1],[w-m,h-m,-1,-1]].forEach(c=>v.append("path").attr("d",`M${c[0]+c[2]*20},${c[1]}H${c[0]}V${c[1]+c[3]*20}`).attr("fill","none").attr("stroke","#a8f4ff").attr("stroke-width",1.5));
+const sw=v.append("g").attr("clip-path","url(#cc)").append("g").attr("transform",`translate(${mx},${my})`).append("g");
+sw.append("animateTransform").attr("attributeName","transform").attr("type","rotate").attr("from","0").attr("to","360").attr("dur","8s").attr("repeatCount","indefinite");
+[[42,.07],[24,.1],[10,.16]].forEach(a=>{const t=a[0]*Math.PI/180;sw.append("path").attr("d",`M0,0L420,0A420,420 0 0 0 ${420*Math.cos(t)},${-420*Math.sin(t)}Z`).attr("fill","#2bd3ff").attr("opacity",a[1])});
+sw.append("line").attr("x2",420).attr("stroke","#a8f4ff").attr("stroke-width",1.5);
+v.append("text").attr("x",w-m).attr("y",m-16).attr("text-anchor","end").text("SYS // COMPASS · SWEEP ACTIVE");
 [["← VENGEANCE",m,h-14,"start"],["JUSTICE →",w-m,h-14,"end"],["↑ HUMANITY",8,m-20,"start"],["↓ SYMBOL",8,h-m+14,"start"]].forEach(t=>v.append("text").attr("x",t[1]).attr("y",t[2]).attr("text-anchor",t[3]).text(t[0]));
-dots(v.append("g"),d=>x(xs(d)),d=>y(ys(d)),d=>3+Math.max(0,d.priority-5)*1.2)}
-function matrix(s){const c=d3.scaleLinear([4,7,10],["#0d1620","#2f5380","#c6a15b"]),rows=[...D].sort((a,b)=>sk==="priority"?b.priority-a.priority:b.traits[sk]-a.traits[sk]||b.priority-a.priority);
+dots(v.append("g"),d=>x(xs(d)),d=>y(ys(d)),d=>3+Math.max(0,d.priority-5)*1.2);
+const rt=v.append("circle").attr("class","ret").attr("r",15).attr("fill","none").attr("stroke","#a8f4ff").attr("stroke-dasharray","5 4").attr("pointer-events","none");RP=d=>rt.attr("cx",x(xs(d))).attr("cy",y(ys(d)));RP(sel)}
+function matrix(s){const c=d3.scaleLinear([4,7,10],["#0a1118","#1a86a8","#a8f4ff"]),rows=[...D].sort((a,b)=>sk==="priority"?b.priority-a.priority:b.traits[sk]-a.traits[sk]||b.priority-a.priority);
 const t=s.append("div").attr("class","scroll").append("table");t.append("thead").append("tr").selectAll("th").data(["TITLE",...TR]).join("th").attr("class",k=>k===sk?"on":"").text(k=>k.toUpperCase()).on("click",(e,k)=>{sk=TR.includes(k)?k:"priority";draw();refresh()});
 const r=t.append("tbody").selectAll("tr").data(rows).join("tr");r.append("td").attr("class","t").html(d=>`<span class="k" style="background:${col(d)}"></span>${d.year} ${d.title}`).on("click",(e,d)=>pick(d));
-TR.forEach(k=>r.append("td").style("background",d=>c(d.traits[k])).style("color",d=>d.traits[k]>=8.5?"#05070a":"#cfd8e3").text(d=>f1(d.traits[k])))}
+TR.forEach(k=>r.append("td").style("background",d=>c(d.traits[k])).style("color",d=>d.traits[k]>=8.5?"#05080c":"#a9c4d1").text(d=>f1(d.traits[k])))}
 const save=()=>localStorage.setItem("kw2",JSON.stringify(O)),esc=t=>t.replace(/[&<>]/g,c=>"&#"+c.charCodeAt(0)+";"),rate=v=>{v?O.r[sel.id]=+v:delete O.r[sel.id];save()},note=v=>{O.n[sel.id]=v;save()};
-let TT="Justice";const C={a:"Kevin Conroy",b:"Christian Bale"},vec=l=>TR.map(k=>d3.mean(l,d=>d.traits[k])),tv=d=>TR.map(k=>d.traits[k]),sim=(a,b)=>Math.max(0,Math.round(100-35*d3.mean(a,(v,i)=>Math.abs(v-b[i])))),
+let TT="Justice",RP=null;const C={a:"Kevin Conroy",b:"Christian Bale"},vec=l=>TR.map(k=>d3.mean(l,d=>d.traits[k])),tv=d=>TR.map(k=>d.traits[k]),sim=(a,b)=>Math.max(0,Math.round(100-35*d3.mean(a,(v,i)=>Math.abs(v-b[i])))),
 actors=()=>{const m=new Map;D.forEach(d=>(d.actor||"").split(" / ").forEach(n=>n&&(m.get(n)||m.set(n,[]).get(n)).push(d)));return new Map([...m].filter(e=>e[1].length>=2).sort((a,b)=>b[1].length-a[1].length))},
 YV=()=>{const r=D.filter(d=>O.r[d.id]),b=r.length>=3?r:D.filter(seen);if(b.length<3)return null;const w=d=>r.length>=3?O.r[d.id]:1;return TR.map(k=>d3.sum(b,d=>w(d)*d.traits[k])/d3.sum(b,w))},
 why=d=>{const y=YV();return TR.map(k=>[k,d.traits[k]]).sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>`${x[0]} ${f1(x[1])}`).join(" · ")+(y?` · ${sim(y,tv(d))}% match to your Batman`:" · rate 3+ titles to get a personal match")};
 function radar(ser,lab){const R=88,a=i=>i*2*Math.PI/8-Math.PI/2,r=d3.scaleLinear([2,10],[0,R]),P=(v,i)=>[Math.cos(a(i))*r(v),Math.sin(a(i))*r(v)];
-return`<svg viewBox="-175 -122 350 244">`+[4,6,8,10].map(v=>`<polygon points="${TR.map((_,i)=>P(v,i))}" fill="none" stroke="#1b2733"/>`).join("")+TR.map((k,i)=>{const[x,y]=P(10.9,i),[x2,y2]=P(10,i);return`<line x2="${x2}" y2="${y2}" stroke="#1b2733"/><text x="${x}" y="${y+3}" text-anchor="${Math.abs(x)<5?"middle":x>0?"start":"end"}">${lab(k)}</text>`}).join("")+
+return`<svg viewBox="-175 -122 350 244">`+[4,6,8,10].map(v=>`<polygon points="${TR.map((_,i)=>P(v,i))}" fill="none" stroke="#172733"/>`).join("")+TR.map((k,i)=>{const[x,y]=P(10.9,i),[x2,y2]=P(10,i);return`<line x2="${x2}" y2="${y2}" stroke="#172733"/><text x="${x}" y="${y+3}" text-anchor="${Math.abs(x)<5?"middle":x>0?"start":"end"}">${lab(k)}</text>`}).join("")+
 ser.map(q=>`<polygon class="s" points="${q.v.map((v,i)=>P(v,i))}" fill="${q.c}" fill-opacity=".2" stroke="${q.c}" stroke-width="1.5"/>`+q.v.map((v,i)=>`<circle cx="${P(v,i)[0]}" cy="${P(v,i)[1]}" r="2.5" fill="${q.c}"/>`).join("")).join("")+"</svg>"}
-function time(s){s.append("div").html(TR.map(k=>`<button class="chip ${k===TT?"on":""}" style="--c:#c6a15b" onclick="TT='${k}';draw();refresh()">${k}</button>`).join(" "));
+function time(s){s.append("div").html(TR.map(k=>`<button class="chip ${k===TT?"on":""}" style="--c:#2bd3ff" onclick="TT='${k}';draw();refresh()">${k}</button>`).join(" "));
 const w=960,h=380,m=40,x=d3.scaleLinear([1940,2028],[m,w-m]),y=d3.scaleLinear([4,10],[h-m,m]),v=s.append("svg").attr("viewBox",`0 0 ${w} ${h}`);
 v.append("g").attr("class","axis").attr("transform",`translate(0,${h-m})`).call(d3.axisBottom(x).tickFormat(d3.format("d")).ticks(9));v.append("g").attr("class","axis").attr("transform",`translate(${m},0)`).call(d3.axisLeft(y).ticks(6));
-v.append("path").datum(d3.rollups(D,a=>d3.mean(a,d=>d.traits[TT]),d=>+d.year).sort((a,b)=>a[0]-b[0])).attr("fill","none").attr("stroke","#c6a15b").attr("stroke-width",2).attr("d",d3.line().x(d=>x(d[0])).y(d=>y(d[1])).curve(d3.curveMonotoneX));
+v.append("path").datum(d3.rollups(D,a=>d3.mean(a,d=>d.traits[TT]),d=>+d.year).sort((a,b)=>a[0]-b[0])).attr("fill","none").attr("stroke","#2bd3ff").attr("stroke-width",2).attr("d",d3.line().x(d=>x(d[0])).y(d=>y(d[1])).curve(d3.curveMonotoneX));
 dots(v.append("g"),d=>x(+d.year),d=>y(d.traits[TT]),()=>3.5)}
 function compare(s){const A=actors(),N=[...A.keys()];if(!A.has(C.a))C.a=N[0];if(!A.has(C.b))C.b=N[1];const op=v=>N.map(n=>`<option ${n===v?"selected":""}>${n}</option>`).join(""),a=vec(A.get(C.a)),b=vec(A.get(C.b));
-s.html(`<select onchange="C.a=this.value;draw()">${op(C.a)}</select> <span class="mut">vs</span> <select onchange="C.b=this.value;draw()">${op(C.b)}</select>${radar([{v:a,c:"#c6a15b"},{v:b,c:"#4c78a8"}],k=>k.toUpperCase())}
-<table>${TR.map((k,i)=>`<tr><td class="t">${k}</td><td style="color:#c6a15b">${f1(a[i])}</td><td style="color:#4c78a8">${f1(b[i])}</td><td class="mut">${(a[i]>=b[i]?"+":"")+(a[i]-b[i]).toFixed(1)}</td></tr>`).join("")}</table>`)}
+s.html(`<div style="display:grid;grid-template-columns:minmax(0,430px) 1fr;gap:20px;align-items:center"><div>${radar([{v:a,c:"#2bd3ff"},{v:b,c:"#f2b53b"}],k=>k.toUpperCase())}</div><div><select onchange="C.a=this.value;draw()">${op(C.a)}</select> <span class="mut">vs</span> <select onchange="C.b=this.value;draw()">${op(C.b)}</select>
+<table style="margin-top:12px">${TR.map((k,i)=>`<tr><td class="t">${k}</td><td style="color:#2bd3ff">${f1(a[i])}</td><td style="color:#f2b53b">${f1(b[i])}</td><td class="mut">${(a[i]>=b[i]?"+":"")+(a[i]-b[i]).toFixed(1)}</td></tr>`).join("")}</table></div></div>`)}
 function mine(s){const y=YV();if(!y){s.html('<p class="mut">Rate at least 3 titles (open a case file → Your rating) or mark 3+ as watched. Your Batman is built from them.</p>');return}
 const A=[...actors()].map(([n,l])=>[n,sim(y,vec(l))]).sort((a,b)=>b[1]-a[1]).slice(0,3),R=D.filter(d=>!seen(d)).map(d=>[d,sim(y,tv(d))]).sort((a,b)=>b[1]-a[1]).slice(0,5);
-s.html(`<div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">${radar([{v:y,c:"#c6a15b"},{v:vec(D),c:"#4c78a8"}],k=>k.toUpperCase())}<div><h2>Closest portrayal</h2>${A.map(a=>`<div class="mono">${a[0]} <b style="color:#c6a15b">${a[1]}%</b></div>`).join("")}
-<h2 style="margin-top:14px">Watch next</h2><ol>${R.map(r=>`<li onclick="pick(D[${D.indexOf(r[0])}])">${r[0].title} <span class="mut">${r[1]}%</span></li>`).join("")}</ol></div></div><div class="mut">Amber = your Batman · blue = average of all ${D.length} titles.</div>`)}
+s.html(`<div style="display:grid;grid-template-columns:minmax(0,430px) 1fr;gap:20px;align-items:center">${radar([{v:y,c:"#2bd3ff"},{v:vec(D),c:"#f2b53b"}],k=>k.toUpperCase())}<div><h2>Closest portrayal</h2>${A.map(a=>`<div class="mono">${a[0]} <b style="color:#2bd3ff">${a[1]}%</b></div>`).join("")}
+<h2 style="margin-top:14px">Watch next</h2><ol>${R.map(r=>`<li onclick="pick(D[${D.indexOf(r[0])}])">${r[0].title} <span class="mut">${r[1]}%</span></li>`).join("")}</ol></div></div><div class="mut">Cyan = your Batman · amber = average of all ${D.length} titles.</div>`)}
 function side(){const d=sel,sv=seen(d),n=D.filter(x=>x.year===d.year&&x.id<=d.id).length;
 panel.innerHTML=`<div class="mut mono">CASE ${d.year}-${String(n).padStart(3,"0")} · ${d.category.toUpperCase()}</div><h2 style="margin-top:4px">${d.title}</h2><div class="mut">${d.year} · ${d.actor||"—"} · ${d.family}</div><span class="why">${d.why.toUpperCase()}</span>
-${radar([{v:tv(d),c:"#c6a15b"}],k=>`${k.toUpperCase()} ${f1(d.traits[k])}`)}
-<h2>Reception</h2><div class="mut mono">PUBLIC ${f1(d.combined)} · CHARACTER ${f1(d.character)} · PRIORITY <b style="color:#c6a15b">${f1(d.priority)}</b> (#${d.priority_rank})<br>IMDb ${f1(d.imdb)} · RT ${d.rt_critics??"—"}% / ${d.rt_audience??"—"}% · META ${d.metacritic??"—"}</div>
+${radar([{v:tv(d),c:"#2bd3ff"}],k=>`${k.toUpperCase()} ${f1(d.traits[k])}`)}
+<h2>Reception</h2><div class="mut mono">PUBLIC ${f1(d.combined)} · CHARACTER ${f1(d.character)} · PRIORITY <b style="color:#2bd3ff">${f1(d.priority)}</b> (#${d.priority_rank})<br>IMDb ${f1(d.imdb)} · RT ${d.rt_critics??"—"}% / ${d.rt_audience??"—"}% · META ${d.metacritic??"—"}</div>
 <h2 style="margin-top:12px">Your status</h2><button class="go" onclick="toggle()">${sv?"✓ WATCHED — UNDO":"MARK WATCHED"}</button> <select onchange="rate(this.value)"><option value="">Your rating</option>${d3.range(1,11).map(i=>`<option ${O.r[d.id]==i?"selected":""}>${i}</option>`).join("")}</select>
 <textarea oninput="note(this.value)" placeholder="Case notes…">${esc(O.n[d.id]||"")}</textarea>${sv?"":`<h2 style="margin-top:12px">Why watch this</h2><div class="mut mono">${why(d)}</div>`}`;
 const nx=D.filter(d=>!seen(d)&&ok(d)).sort((a,b)=>b.priority-a.priority).slice(0,8);

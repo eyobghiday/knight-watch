@@ -1,4 +1,4 @@
-Copyright (c) 2026 Personal Owner. All rights reserved.
+Copyright (c) 2026 Eyob Ghiday. All rights reserved.
 
 This repository, including its data, configuration, scripts, generated HTML/CSS/SVG
 visualizations, and documentation, is the sole personal property of the owner.
