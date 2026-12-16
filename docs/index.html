@@ -31,15 +31,25 @@ textarea{width:100%;height:70px;margin-top:8px;background:#0a1118;border:1px sol
 h1 a{color:inherit;text-decoration:none}.ret{transform-box:fill-box;transform-origin:center;animation:rot 5s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}
 #ab{position:absolute;top:12px;right:14px;z-index:5;width:28px;height:28px;border-radius:50%;border:1px solid var(--am);background:rgba(5,8,12,.8);color:var(--am);font:700 14px var(--mono);cursor:pointer}#ab:hover{box-shadow:0 0 12px var(--am)}
 #about{position:fixed;inset:0;z-index:20;background:rgba(2,4,6,.82);display:flex;align-items:center;justify-content:center}#about[hidden]{display:none}.box{max-width:460px;margin:20px;background:#0a1118;border:1px solid var(--am);border-left:3px solid var(--am);padding:22px;box-shadow:0 0 30px rgba(43,211,255,.25)}.box a{color:var(--cy)}
+#dos{position:fixed;inset:0;z-index:21;background:rgba(2,4,6,.86);display:flex;align-items:center;justify-content:center;cursor:pointer}#dos[hidden]{display:none}
+.dos{position:relative;max-width:720px;width:calc(100% - 40px);overflow:hidden;animation:rise .3s cubic-bezier(.2,.9,.3,1)}.dos a{color:var(--am)}
+.dos:before{content:"";position:absolute;left:0;right:0;height:2px;background:var(--am);box-shadow:0 0 14px var(--am);animation:scan .8s ease-out both}
+.dg{display:grid;grid-template-columns:200px 1fr;gap:18px;margin-top:10px}.po{width:100%;display:block;border:1px solid var(--ln)}
+.nop{aspect-ratio:2/3;display:grid;place-items:center;border:1px dashed var(--mut);color:var(--mut);font:11px var(--mono);text-align:center}
+.rw{display:flex;justify-content:space-between;gap:12px;font:12px var(--mono);padding:4px 0;border-bottom:1px solid var(--ln)}.rw span{color:var(--mut)}.rw b{font-weight:400;text-align:right}
+.g3{display:grid;grid-template-columns:1fr minmax(0,430px) 1fr;gap:18px;align-items:center}
+.inf{position:absolute;top:10px;right:28px;font:10px var(--mono);letter-spacing:.1em;background:0;border:1px solid var(--am);color:var(--am);padding:3px 7px;cursor:pointer}.inf:hover{background:var(--am);color:#05080c}
+@keyframes rise{from{opacity:0;transform:translateY(14px) scale(.96)}}@keyframes scan{from{top:0;opacity:1}to{top:100%;opacity:0}}
+@media(max-width:760px){.dg,.g3{grid-template-columns:1fr}}
 @keyframes fl{50%{opacity:.25}}
 </style></head><body>
 <header><svg id="sky" viewBox="0 0 1200 140" preserveAspectRatio="xMidYMax slice"></svg>
 <div class="top"><div><h1><a id="home" href="./">KNIGHT·WATCH</a></h1><div class="sub">BATCOMPUTER // WAYNE ENTERPRISES · APPLIED SCIENCES</div></div><div id="hud"></div></div>
 <button id="ab" aria-label="About" title="About">i</button>
-<nav id="nav"><button data-v="archive" class="on">Archive</button><button data-v="compass">Compass</button><button data-v="matrix">Matrix</button><button data-v="time">Across time</button><button data-v="compare">DNA</button><button data-v="mine">Your Batman</button></nav></header>
+<nav id="nav"><button data-v="archive" class="on">Archive</button><button data-v="compass">Compass</button><button data-v="time">Across time</button><button data-v="compare">DNA</button><button data-v="mine">Your Batman</button><button data-v="matrix">Matrix</button></nav></header>
 <div id="ctl"><input id="q" type="search" placeholder="Search title, actor, universe  ( / )"><span id="chips"></span><select id="fam"></select><button class="go" id="pk">Tonight's pick</button></div>
 <main><div class="card"><h2 id="vt"></h2><div class="mut" id="vh" style="margin-bottom:8px"></div><div id="stage"></div></div>
-<aside><div class="card" id="panel"></div><div class="card"><h2>Next up</h2><ol id="next"></ol></div></aside></main><div id="tip"></div><div id="about" hidden><div class="box"><h2>Knight-Watch</h2><p>An interactive archive of Batman across film and television: a timeline, a character Compass, a trait Matrix and your own viewing history. Scores are personal analysis; ratings come from public sources.</p>
+<aside><div class="card" id="panel"></div><div class="card"><h2>Next up</h2><ol id="next"></ol></div></aside></main><div id="tip"></div><div id="dos" hidden><div class="box dos"></div></div><div id="about" hidden><div class="box"><h2>Knight-Watch</h2><p>An interactive archive of Batman across film and television: a timeline, a character Compass, a trait Matrix and your own viewing history. Scores are personal analysis; ratings come from public sources.</p>
 <p class="mono" style="color:var(--mut)">© 2026 Eyob Ghiday. All rights reserved.</p><p><a href="https://github.com/eyobghiday/knight-watch" target="_blank" rel="noopener">github.com/eyobghiday/knight-watch</a></p><button class="go" onclick="about.hidden=true">Close</button></div></div>
 <script src="vendor/d3.min.js"></script>
 <script>
@@ -62,7 +72,12 @@ fam.onchange=()=>{F.fam=fam.value;style()};go("archive")});
 q.oninput=()=>{F.q=q.value.trim().toLowerCase();style()};addEventListener("keydown",e=>{if(e.key==="/"&&document.activeElement!==q){e.preventDefault();q.focus()}});
 nav.onclick=e=>e.target.dataset.v&&go(e.target.dataset.v);pk.onclick=()=>{const c=D.filter(d=>!seen(d)&&ok(d)).sort((a,b)=>b.priority-a.priority).slice(0,15);if(!c.length)return;let n=0;
 const t=setInterval(()=>{sel=c[Math.random()*c.length|0];refresh();if(++n>14){clearInterval(t);const w=c.map(d=>d.priority**6);let r=Math.random()*d3.sum(w),i=0;while((r-=w[i])>0)i++;sel=c[i];refresh()}},70)};
-ab.onclick=()=>about.hidden=false;about.onclick=e=>{if(e.target===about)about.hidden=true};addEventListener("keydown",e=>{if(e.key==="Escape")about.hidden=true});
+dos.onclick=()=>dos.hidden=true;let X={};fetch("data/extra.json").then(r=>r.ok?r.json():{}).then(j=>X=j).catch(()=>{});
+function dossier(){const d=sel,x=X[d.title]||{},c=col(d),n=D.filter(z=>z.year===d.year&&z.id<=d.id).length,row=(l,v)=>v?`<div class="rw"><span>${l}</span><b>${esc(String(v))}</b></div>`:"",b=dos.firstElementChild;
+b.style.setProperty("--am",c);b.innerHTML=`<div class="mut mono">CASE ${d.year}-${String(n).padStart(3,"0")} · DOSSIER${x.imdb_id?" · "+x.imdb_id:""}</div><div class="dg"><div>${x.poster?`<img class="po" referrerpolicy="no-referrer" src="${esc(x.poster)}" onerror="this.outerHTML='<div class=nop>NO POSTER ON FILE</div>'">`:'<div class="nop">NO POSTER ON FILE</div>'}</div>
+<div><h2 style="font-size:15px">${esc(d.title)}</h2><div class="mut">${[d.year,x.rated,x.runtime].filter(Boolean).join(" · ")}</div>${row("DIRECTOR",x.director)}${row("CAST",x.cast)}${row("RELEASED",x.released)}${row("BATMAN",d.actor)}${row("UNIVERSE",d.family+" / "+d.universe)}${row("RECEPTION",`IMDb ${f1(d.imdb)} · RT ${d.rt_critics??"—"}%`)}${row("PRIORITY",`${f1(d.priority)} (#${d.priority_rank})`)}
+${x.plot?`<p class="mut" style="margin:10px 0 0">${esc(x.plot)}</p>`:""}<p class="mono" style="color:${c};margin:10px 0 0;font-size:12px">${why(d)}</p>${x.imdb_id?`<a href="https://www.imdb.com/title/${x.imdb_id}/" target="_blank" rel="noopener">IMDb ↗</a>`:""}</div></div><div class="mut" style="font-size:10px;margin-top:12px;letter-spacing:.1em">CLICK ANYWHERE OR PRESS ESC TO CLOSE</div>`;dos.hidden=false}
+ab.onclick=()=>about.hidden=false;about.onclick=e=>{if(e.target===about)about.hidden=true};addEventListener("keydown",e=>{if(e.key==="Escape")about.hidden=dos.hidden=true});
 home.onclick=e=>{if(e.metaKey||e.ctrlKey)return;e.preventDefault();F.c=new Set("LAT");F.fam="all";F.q="";q.value="";fam.value="all";document.querySelectorAll("#chips .chip").forEach(b=>b.classList.add("on"));sk="priority";sel=D.find(d=>d.priority_rank===1);scrollTo(0,0);go("archive")};
 function go(v){view=v;document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.v===v));draw();refresh()}
 function refresh(){style();side()}function pick(d){sel=d;refresh()}
@@ -110,23 +125,26 @@ YV=()=>{const r=D.filter(d=>O.r[d.id]),b=r.length>=3?r:D.filter(seen);if(b.lengt
 why=d=>{const y=YV();return TR.map(k=>[k,d.traits[k]]).sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>`${x[0]} ${f1(x[1])}`).join(" · ")+(y?` · ${sim(y,tv(d))}% match to your Batman`:" · rate 3+ titles to get a personal match")};
 function radar(ser,lab){const R=88,a=i=>i*2*Math.PI/8-Math.PI/2,r=d3.scaleLinear([2,10],[0,R]),P=(v,i)=>[Math.cos(a(i))*r(v),Math.sin(a(i))*r(v)];
 return`<svg viewBox="-175 -122 350 244">`+[4,6,8,10].map(v=>`<polygon points="${TR.map((_,i)=>P(v,i))}" fill="none" stroke="#172733"/>`).join("")+TR.map((k,i)=>{const[x,y]=P(10.9,i),[x2,y2]=P(10,i);return`<line x2="${x2}" y2="${y2}" stroke="#172733"/><text x="${x}" y="${y+3}" text-anchor="${Math.abs(x)<5?"middle":x>0?"start":"end"}">${lab(k)}</text>`}).join("")+
-ser.map(q=>`<polygon class="s" points="${q.v.map((v,i)=>P(v,i))}" fill="${q.c}" fill-opacity=".2" stroke="${q.c}" stroke-width="1.5"/>`+q.v.map((v,i)=>`<circle cx="${P(v,i)[0]}" cy="${P(v,i)[1]}" r="2.5" fill="${q.c}"/>`).join("")).join("")+"</svg>"}
+ser.map(q=>`<polygon class="s" style="filter:drop-shadow(0 0 5px ${q.c})" points="${q.v.map((v,i)=>P(v,i))}" fill="${q.c}" fill-opacity=".2" stroke="${q.c}" stroke-width="1.5"/>`+q.v.map((v,i)=>`<circle cx="${P(v,i)[0]}" cy="${P(v,i)[1]}" r="2.5" fill="${q.c}"/>`).join("")).join("")+"</svg>"}
 function time(s){s.append("div").html(TR.map(k=>`<button class="chip ${k===TT?"on":""}" style="--c:#2bd3ff" onclick="TT='${k}';draw();refresh()">${k}</button>`).join(" "));
 const w=960,h=380,m=40,x=d3.scaleLinear([1940,2028],[m,w-m]),y=d3.scaleLinear([4,10],[h-m,m]),v=s.append("svg").attr("viewBox",`0 0 ${w} ${h}`);
 v.append("g").attr("class","axis").attr("transform",`translate(0,${h-m})`).call(d3.axisBottom(x).tickFormat(d3.format("d")).ticks(9));v.append("g").attr("class","axis").attr("transform",`translate(${m},0)`).call(d3.axisLeft(y).ticks(6));
 v.append("path").datum(d3.rollups(D,a=>d3.mean(a,d=>d.traits[TT]),d=>+d.year).sort((a,b)=>a[0]-b[0])).attr("fill","none").attr("stroke","#2bd3ff").attr("stroke-width",2).attr("d",d3.line().x(d=>x(d[0])).y(d=>y(d[1])).curve(d3.curveMonotoneX));
 dots(v.append("g"),d=>x(+d.year),d=>y(d.traits[TT]),()=>3.5)}
-function compare(s){const A=actors(),N=[...A.keys()];if(!A.has(C.a))C.a=N[0];if(!A.has(C.b))C.b=N[1];const op=v=>N.map(n=>`<option ${n===v?"selected":""}>${n}</option>`).join(""),a=vec(A.get(C.a)),b=vec(A.get(C.b));
-s.html(`<div style="display:grid;grid-template-columns:minmax(0,430px) 1fr;gap:20px;align-items:center"><div>${radar([{v:a,c:"#2bd3ff"},{v:b,c:"#f2b53b"}],k=>k.toUpperCase())}</div><div><select onchange="C.a=this.value;draw()">${op(C.a)}</select> <span class="mut">vs</span> <select onchange="C.b=this.value;draw()">${op(C.b)}</select>
-<table style="margin-top:12px">${TR.map((k,i)=>`<tr><td class="t">${k}</td><td style="color:#2bd3ff">${f1(a[i])}</td><td style="color:#f2b53b">${f1(b[i])}</td><td class="mut">${(a[i]>=b[i]?"+":"")+(a[i]-b[i]).toFixed(1)}</td></tr>`).join("")}</table></div></div>`)}
+function compare(s){const A=actors(),N=[...A.keys()];if(!A.has(C.a))C.a=N[0];if(!A.has(C.b))C.b=N[1];const op=v=>N.map(n=>`<option ${n===v?"selected":""}>${n}</option>`).join(""),a=vec(A.get(C.a)),b=vec(A.get(C.b)),
+rows=(v,c,o)=>TR.map((k,i)=>`<div class="rw"><span>${k}</span><b style="color:${c}">${f1(v[i])}${o?` <i class="mut">${(o[i]>=v[i]?"+":"")+(o[i]-v[i]).toFixed(1)}</i>`:""}</b></div>`).join(""),
+core='<circle r="14" fill="none" stroke="#2bd3ff" stroke-dasharray="3 3" class="ret"/><circle r="5" fill="#a8f4ff" style="filter:drop-shadow(0 0 8px #2bd3ff)"/>';
+s.html(`<div class="g3"><div><select onchange="C.a=this.value;draw()">${op(C.a)}</select><div style="margin-top:10px">${rows(a,"#2bd3ff")}</div></div>
+<div>${radar([{v:a,c:"#2bd3ff"},{v:b,c:"#f2b53b"}],k=>k.toUpperCase()).replace("</svg>",core+"</svg>")}</div>
+<div><select onchange="C.b=this.value;draw()">${op(C.b)}</select><div style="margin-top:10px">${rows(b,"#f2b53b",a)}</div></div></div>`)}
 function mine(s){const y=YV();if(!y){s.html('<p class="mut">Rate at least 3 titles (open a case file → Your rating) or mark 3+ as watched. Your Batman is built from them.</p>');return}
 const A=[...actors()].map(([n,l])=>[n,sim(y,vec(l))]).sort((a,b)=>b[1]-a[1]).slice(0,3),R=D.filter(d=>!seen(d)).map(d=>[d,sim(y,tv(d))]).sort((a,b)=>b[1]-a[1]).slice(0,5);
 s.html(`<div style="display:grid;grid-template-columns:minmax(0,430px) 1fr;gap:20px;align-items:center">${radar([{v:y,c:"#2bd3ff"},{v:vec(D),c:"#f2b53b"}],k=>k.toUpperCase())}<div><h2>Closest portrayal</h2>${A.map(a=>`<div class="mono">${a[0]} <b style="color:#2bd3ff">${a[1]}%</b></div>`).join("")}
 <h2 style="margin-top:14px">Watch next</h2><ol>${R.map(r=>`<li onclick="pick(D[${D.indexOf(r[0])}])">${r[0].title} <span class="mut">${r[1]}%</span></li>`).join("")}</ol></div></div><div class="mut">Cyan = your Batman · amber = average of all ${D.length} titles.</div>`)}
 function side(){const d=sel,sv=seen(d),n=D.filter(x=>x.year===d.year&&x.id<=d.id).length;
-panel.innerHTML=`<div class="mut mono">CASE ${d.year}-${String(n).padStart(3,"0")} · ${d.category.toUpperCase()}</div><h2 style="margin-top:4px">${d.title}</h2><div class="mut">${d.year} · ${d.actor||"—"} · ${d.family}</div><span class="why">${d.why.toUpperCase()}</span>
-${radar([{v:tv(d),c:"#2bd3ff"}],k=>`${k.toUpperCase()} ${f1(d.traits[k])}`)}
-<h2>Reception</h2><div class="mut mono">PUBLIC ${f1(d.combined)} · CHARACTER ${f1(d.character)} · PRIORITY <b style="color:#2bd3ff">${f1(d.priority)}</b> (#${d.priority_rank})<br>IMDb ${f1(d.imdb)} · RT ${d.rt_critics??"—"}% / ${d.rt_audience??"—"}% · META ${d.metacritic??"—"}</div>
+panel.style.setProperty("--am",col(d));panel.style.setProperty("--cy",col(d));panel.innerHTML=`<button class="inf" onclick="dossier()">ⓘ DOSSIER</button><div class="mut mono">CASE ${d.year}-${String(n).padStart(3,"0")} · ${d.category.toUpperCase()}</div><h2 style="margin-top:4px">${d.title}</h2><div class="mut">${d.year} · ${d.actor||"—"} · ${d.family}</div><span class="why">${d.why.toUpperCase()}</span>
+${radar([{v:tv(d),c:col(d)}],k=>`${k.toUpperCase()} ${f1(d.traits[k])}`)}
+<h2>Reception</h2><div class="mut mono">PUBLIC ${f1(d.combined)} · CHARACTER ${f1(d.character)} · PRIORITY <b style="color:var(--am)">${f1(d.priority)}</b> (#${d.priority_rank})<br>IMDb ${f1(d.imdb)} · RT ${d.rt_critics??"—"}% / ${d.rt_audience??"—"}% · META ${d.metacritic??"—"}</div>
 <h2 style="margin-top:12px">Your status</h2><button class="go" onclick="toggle()">${sv?"✓ WATCHED — UNDO":"MARK WATCHED"}</button> <select onchange="rate(this.value)"><option value="">Your rating</option>${d3.range(1,11).map(i=>`<option ${O.r[d.id]==i?"selected":""}>${i}</option>`).join("")}</select>
 <textarea oninput="note(this.value)" placeholder="Case notes…">${esc(O.n[d.id]||"")}</textarea>${sv?"":`<h2 style="margin-top:12px">Why watch this</h2><div class="mut mono">${why(d)}</div>`}`;
 const nx=D.filter(d=>!seen(d)&&ok(d)).sort((a,b)=>b.priority-a.priority).slice(0,8);
