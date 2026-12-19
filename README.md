@@ -1,5 +1,6 @@
 # Knight-Watch
-Batman media archive: timeline, character Compass and trait Matrix. Live: https://knight-watch.eyobghiday.com
+My personal Batman media archive: timeline, character Compass and trait Matrix. 
+Check it out here: https://knight-watch.eyobghiday.com
 
 ```
 data/titles.csv, config.json   inputs (facts + your trait scores)
@@ -14,6 +15,9 @@ Update: `python src/export_xlsx.py Batman_Visual_Database_v2.xlsx` (optional) th
 
 Watched flags from Excel are published; ticks you make on the site are saved in your browser on top of them. `--hide-watched` removes the flags, `--personal` adds your ratings/notes.
 
-Posters, cast and director (the DOSSIER card): get a free key at https://www.omdbapi.com/apikey.aspx, then
-`OMDB_API_KEY=yourkey python src/enrich.py` and commit docs/data/extra.json. Fix a wrong match in data/imdb_ids.json.
+Posters, cast and director (the DOSSIER card): I pulled them from the official IMDB on the fly using api key. 
+`OMDB_API_KEY=yourkey python src/enrich.py` and commit docs/data/extra.json. a mismatch data can be fixed manually in data/imdb_ids.json.
 Without it the dossier still opens and shows the case-file info.
+
+## Contact
+Eyob Ghiday - Feel free to [email](mailto:eyobghiday1@gmail.com) me for any feedback or complaints. 

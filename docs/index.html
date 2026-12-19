@@ -32,7 +32,7 @@ h1 a{color:inherit;text-decoration:none}.ret{transform-box:fill-box;transform-or
 #ab{position:absolute;top:12px;right:14px;z-index:5;width:28px;height:28px;border-radius:50%;border:1px solid var(--am);background:rgba(5,8,12,.8);color:var(--am);font:700 14px var(--mono);cursor:pointer}#ab:hover{box-shadow:0 0 12px var(--am)}
 #about{position:fixed;inset:0;z-index:20;background:rgba(2,4,6,.82);display:flex;align-items:center;justify-content:center}#about[hidden]{display:none}.box{max-width:460px;margin:20px;background:#0a1118;border:1px solid var(--am);border-left:3px solid var(--am);padding:22px;box-shadow:0 0 30px rgba(43,211,255,.25)}.box a{color:var(--cy)}
 #dos{position:fixed;inset:0;z-index:21;background:rgba(2,4,6,.86);display:flex;align-items:center;justify-content:center;cursor:pointer}#dos[hidden]{display:none}
-.dos{position:relative;max-width:720px;width:calc(100% - 40px);overflow:hidden;animation:rise .3s cubic-bezier(.2,.9,.3,1)}.dos a{color:var(--am)}
+.dos{position:relative;max-width:720px;width:calc(100% - 40px);overflow:hidden}.dos a{color:var(--am)}
 .dos:before{content:"";position:absolute;left:0;right:0;height:2px;background:var(--am);box-shadow:0 0 14px var(--am);animation:scan .8s ease-out both}
 .dg{display:grid;grid-template-columns:200px 1fr;gap:18px;margin-top:10px}.po{width:100%;display:block;border:1px solid var(--ln)}
 .nop{aspect-ratio:2/3;display:grid;place-items:center;border:1px dashed var(--mut);color:var(--mut);font:11px var(--mono);text-align:center}
@@ -41,14 +41,18 @@ h1 a{color:inherit;text-decoration:none}.ret{transform-box:fill-box;transform-or
 .inf{position:absolute;top:10px;right:28px;font:10px var(--mono);letter-spacing:.1em;background:0;border:1px solid var(--am);color:var(--am);padding:3px 7px;cursor:pointer}.inf:hover{background:var(--am);color:#05080c}
 @keyframes rise{from{opacity:0;transform:translateY(14px) scale(.96)}}@keyframes scan{from{top:0;opacity:1}to{top:100%;opacity:0}}
 @media(max-width:760px){.dg,.g3{grid-template-columns:1fr}}
+.agent{display:flex;gap:12px;margin-top:14px;padding:12px;border:1px solid var(--ln);border-left:3px solid var(--am);background:rgba(10,17,24,.7)}
+.av{flex:none;width:36px;height:36px;display:grid;place-items:center;background:rgba(43,211,255,.1);color:var(--am);font:700 15px var(--mono);clip-path:polygon(25% 5%,75% 5%,100% 50%,75% 95%,25% 95%,0 50%);animation:pl 2.4s infinite}
+.agent .nm{font:10px var(--mono);letter-spacing:.18em;color:var(--am);margin-bottom:4px}.agent .tx{font-size:13px;line-height:1.55;white-space:pre-line;min-height:7em}.agent .tx.ty:after{content:"▌";color:var(--am);animation:bl 1s steps(1) infinite}.agent .q{margin-top:6px;color:var(--mut);font-style:italic;font-size:12px}
+@keyframes pl{50%{opacity:.5}}@keyframes bl{50%{opacity:0}}
 @keyframes fl{50%{opacity:.25}}
 </style></head><body>
 <header><svg id="sky" viewBox="0 0 1200 140" preserveAspectRatio="xMidYMax slice"></svg>
 <div class="top"><div><h1><a id="home" href="./">KNIGHT·WATCH</a></h1><div class="sub">BATCOMPUTER // WAYNE ENTERPRISES · APPLIED SCIENCES</div></div><div id="hud"></div></div>
 <button id="ab" aria-label="About" title="About">i</button>
-<nav id="nav"><button data-v="archive" class="on">Archive</button><button data-v="compass">Compass</button><button data-v="time">Across time</button><button data-v="compare">DNA</button><button data-v="mine">Your Batman</button><button data-v="matrix">Matrix</button></nav></header>
+<nav id="nav"><button data-v="compass" class="on">Compass</button><button data-v="archive">Archive</button><button data-v="time">Across time</button><button data-v="compare">DNA</button><button data-v="mine">Your Batman</button><button data-v="matrix">Matrix</button></nav></header>
 <div id="ctl"><input id="q" type="search" placeholder="Search title, actor, universe  ( / )"><span id="chips"></span><select id="fam"></select><button class="go" id="pk">Tonight's pick</button></div>
-<main><div class="card"><h2 id="vt"></h2><div class="mut" id="vh" style="margin-bottom:8px"></div><div id="stage"></div></div>
+<main><div class="card"><h2 id="vt"></h2><div class="mut" id="vh" style="margin-bottom:8px"></div><div id="stage"></div><div id="agent"></div></div>
 <aside><div class="card" id="panel"></div><div class="card"><h2>Next up</h2><ol id="next"></ol></div></aside></main><div id="tip"></div><div id="dos" hidden><div class="box dos"></div></div><div id="about" hidden><div class="box"><h2>Knight-Watch</h2><p>An interactive archive of Batman across film and television: a timeline, a character Compass, a trait Matrix and your own viewing history. Scores are personal analysis; ratings come from public sources.</p>
 <p class="mono" style="color:var(--mut)">© 2026 Eyob Ghiday. All rights reserved.</p><p><a href="https://github.com/eyobghiday/knight-watch" target="_blank" rel="noopener">github.com/eyobghiday/knight-watch</a></p><button class="go" onclick="about.hidden=true">Close</button></div></div>
 <script src="vendor/d3.min.js"></script>
@@ -56,7 +60,7 @@ h1 a{color:inherit;text-decoration:none}.ret{transform-box:fill-box;transform-or
 const TR=["Moral","Justice","Stoic","Patience","Mercy","Sacrifice","Detective","Humanity"],BAT="M50 6L54 12L60 11C68 8 80 9 92 18C86 17 80 18 77 23C74 20 70 20 67 23C63 21 58 24 56 31L53 24L50 36L47 24L44 31C42 24 37 21 33 23C30 20 26 20 23 23C20 18 14 17 8 18C20 9 32 8 40 11L46 12Z";
 const CAT={L:["Live action","#f2b53b"],A:["Animated","#2bd3ff"],T:["TV","#4fe0aa"]},ck=d=>d.category.includes("Live")?"L":d.category==="Television"?"T":"A",col=d=>CAT[ck(d)][1];
 const O=Object.assign({on:[],off:[],r:{},n:{}},JSON.parse(localStorage.getItem("kw2")||"{}")),F={c:new Set("LAT"),fam:"all",q:""};
-let D,sel,view="archive",sk="priority";const f1=x=>x==null?"—":x.toFixed(1),seen=d=>O.on.includes(d.id)||(d.watched&&!O.off.includes(d.id)),
+let D,sel,view="compass",sk="priority";const f1=x=>x==null?"—":x.toFixed(1),seen=d=>O.on.includes(d.id)||(d.watched&&!O.off.includes(d.id)),
 ok=d=>F.c.has(ck(d))&&(F.fam==="all"||d.family===F.fam)&&(!F.q||(d.title+d.actor+d.universe).toLowerCase().includes(F.q));
 (function(){const s=d3.select("#sky");let r=7;const R=()=>(r=r*16807%2147483647)/2147483647;
 s.append("defs").html('<linearGradient id="bm" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2bd3ff" stop-opacity=".5"/><stop offset="1" stop-color="#2bd3ff" stop-opacity="0"/></linearGradient>');
@@ -68,26 +72,30 @@ for(let i=0;i<w*h/90;i++)if(R()>.55)g.append("rect").attr("x",x+3+R()*(w-8)).att
 fetch("data/batman.json").then(r=>r.json()).then(j=>{D=j.titles;sel=D.find(d=>d.priority_rank===1);
 d3.select("#chips").selectAll("button").data(Object.entries(CAT)).join("button").attr("class","chip on").style("--c",d=>d[1][1]).text(d=>d[1][0]).on("click",function(e,d){F.c.has(d[0])?F.c.delete(d[0]):F.c.add(d[0]);this.classList.toggle("on");style()});
 d3.select("#fam").selectAll("option").data(["all",...new Set(D.map(d=>d.family))]).join("option").text(d=>d==="all"?"All universes":d).attr("value",d=>d).on("change",null);
-fam.onchange=()=>{F.fam=fam.value;style()};go("archive")});
+fam.onchange=()=>{F.fam=fam.value;style()};go("compass")});
 q.oninput=()=>{F.q=q.value.trim().toLowerCase();style()};addEventListener("keydown",e=>{if(e.key==="/"&&document.activeElement!==q){e.preventDefault();q.focus()}});
-nav.onclick=e=>e.target.dataset.v&&go(e.target.dataset.v);pk.onclick=()=>{const c=D.filter(d=>!seen(d)&&ok(d)).sort((a,b)=>b.priority-a.priority).slice(0,15);if(!c.length)return;let n=0;
-const t=setInterval(()=>{sel=c[Math.random()*c.length|0];refresh();if(++n>14){clearInterval(t);const w=c.map(d=>d.priority**6);let r=Math.random()*d3.sum(w),i=0;while((r-=w[i])>0)i++;sel=c[i];refresh()}},70)};
-dos.onclick=()=>dos.hidden=true;let X={};fetch("data/extra.json").then(r=>r.ok?r.json():{}).then(j=>X=j).catch(()=>{});
+nav.onclick=e=>e.target.dataset.v&&go(e.target.dataset.v);pk.onclick=()=>{clearTimeout(PT);const c=D.filter(d=>!seen(d)&&ok(d)).sort((a,b)=>b.priority-a.priority).slice(0,15);if(!c.length)return;let n=0;
+const t=setInterval(()=>{sel=c[Math.random()*c.length|0];refresh();if(++n>14){clearInterval(t);const w=c.map(d=>d.priority**6);let r=Math.random()*d3.sum(w),i=0;while((r-=w[i])>0)i++;sel=c[i];refresh();panel.scrollIntoView({block:"nearest",behavior:"smooth"});PT=setTimeout(()=>{if(dos.hidden)dossier()},1600)}},70)};
+dos.onclick=closeDos;let X={};fetch("data/extra.json").then(r=>r.ok?r.json():{}).then(j=>X=j).catch(()=>{});
 function dossier(){const d=sel,x=X[d.title]||{},c=col(d),n=D.filter(z=>z.year===d.year&&z.id<=d.id).length,row=(l,v)=>v?`<div class="rw"><span>${l}</span><b>${esc(String(v))}</b></div>`:"",b=dos.firstElementChild;
 b.style.setProperty("--am",c);b.innerHTML=`<div class="mut mono">CASE ${d.year}-${String(n).padStart(3,"0")} · DOSSIER${x.imdb_id?" · "+x.imdb_id:""}</div><div class="dg"><div>${x.poster?`<img class="po" referrerpolicy="no-referrer" src="${esc(x.poster)}" onerror="this.outerHTML='<div class=nop>NO POSTER ON FILE</div>'">`:'<div class="nop">NO POSTER ON FILE</div>'}</div>
-<div><h2 style="font-size:15px">${esc(d.title)}</h2><div class="mut">${[d.year,x.rated,x.runtime].filter(Boolean).join(" · ")}</div>${row("DIRECTOR",x.director)}${row("CAST",x.cast)}${row("RELEASED",x.released)}${row("BATMAN",d.actor)}${row("UNIVERSE",d.family+" / "+d.universe)}${row("RECEPTION",`IMDb ${f1(d.imdb)} · RT ${d.rt_critics??"—"}%`)}${row("PRIORITY",`${f1(d.priority)} (#${d.priority_rank})`)}
-${x.plot?`<p class="mut" style="margin:10px 0 0">${esc(x.plot)}</p>`:""}<p class="mono" style="color:${c};margin:10px 0 0;font-size:12px">${why(d)}</p>${x.imdb_id?`<a href="https://www.imdb.com/title/${x.imdb_id}/" target="_blank" rel="noopener">IMDb ↗</a>`:""}</div></div><div class="mut" style="font-size:10px;margin-top:12px;letter-spacing:.1em">CLICK ANYWHERE OR PRESS ESC TO CLOSE</div>`;dos.hidden=false}
-ab.onclick=()=>about.hidden=false;about.onclick=e=>{if(e.target===about)about.hidden=true};addEventListener("keydown",e=>{if(e.key==="Escape")about.hidden=dos.hidden=true});
-home.onclick=e=>{if(e.metaKey||e.ctrlKey)return;e.preventDefault();F.c=new Set("LAT");F.fam="all";F.q="";q.value="";fam.value="all";document.querySelectorAll("#chips .chip").forEach(b=>b.classList.add("on"));sk="priority";sel=D.find(d=>d.priority_rank===1);scrollTo(0,0);go("archive")};
-function go(v){view=v;document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.v===v));draw();refresh()}
-function refresh(){style();side()}function pick(d){sel=d;refresh()}
+<div><h2 style="font-size:15px">${esc(d.title)}</h2><div class="mut">${[d.year,x.rated,x.runtime].filter(Boolean).join(" · ")}</div>${row("DIRECTOR",x.director)}${row("CAST",x.cast)}${row("RELEASED",x.released)}${row("BATMAN",d.actor)}${row("UNIVERSE",d.family+" / "+d.universe)}${row("RECEPTION",`IMDb ${f1(d.imdb)} · RT ${d.rt_critics!=null?d.rt_critics+"%":"—"}`)}${row("PRIORITY",`${f1(d.priority)} (#${d.priority_rank})`)}
+${x.plot?`<p class="mut" style="margin:10px 0 0">${esc(x.plot)}</p>`:""}<p class="mono" style="color:${c};margin:10px 0 0;font-size:12px">${why(d)}</p>${x.imdb_id?`<a href="https://www.imdb.com/title/${x.imdb_id}/" target="_blank" rel="noopener">IMDb ↗</a>`:""}</div></div><div class="mut" style="font-size:10px;margin-top:12px;letter-spacing:.1em">CLICK ANYWHERE OR PRESS ESC TO CLOSE</div>`;dos.hidden=false;closing=false;fly(b,false)}
+function fly(b,back){const f=panel.getBoundingClientRect(),t=b.getBoundingClientRect(),tf=`translate(${f.left-t.left}px,${f.top-t.top}px) scale(${f.width/t.width},${f.height/t.height})`;b.style.transformOrigin="0 0";
+const o={duration:back?380:460,easing:back?"cubic-bezier(.6,0,.8,.4)":"cubic-bezier(.2,.9,.25,1)",fill:"forwards"},k=back?[{transform:"none",opacity:1},{transform:tf,opacity:0}]:[{transform:tf,opacity:0},{transform:"none",opacity:1}];
+dos.animate(back?[{opacity:1},{opacity:0}]:[{opacity:0},{opacity:1}],o);return b.animate(k,o)}
+function closeDos(){if(dos.hidden||closing)return;closing=true;fly(dos.firstElementChild,true).onfinish=()=>{dos.hidden=true;closing=false}}
+ab.onclick=()=>about.hidden=false;about.onclick=e=>{if(e.target===about)about.hidden=true};addEventListener("keydown",e=>{if(e.key==="Escape"){about.hidden=true;closeDos()}});
+home.onclick=e=>{if(e.metaKey||e.ctrlKey)return;e.preventDefault();F.c=new Set("LAT");F.fam="all";F.q="";q.value="";fam.value="all";document.querySelectorAll("#chips .chip").forEach(b=>b.classList.add("on"));sk="priority";sel=D.find(d=>d.priority_rank===1);scrollTo(0,0);go("compass")};
+function go(v){clearTimeout(PT);view=v;document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.v===v));draw();refresh()}
+function refresh(){style();side()}function pick(d){clearTimeout(PT);sel=d;refresh()}
 function toggle(){const i=sel.id;if(seen(sel)){O.on=O.on.filter(x=>x!==i);if(sel.watched)O.off.push(i)}else{O.off=O.off.filter(x=>x!==i);O.on.push(i)}localStorage.setItem("kw2",JSON.stringify(O));refresh()}
 function style(){const op=d=>!ok(d)?.07:seen(d)?.32:.95;d3.selectAll("circle.dot").attr("opacity",op).attr("stroke",d=>d===sel?"#fff":"#05080c").attr("stroke-width",d=>d===sel?2.5:1).classed("sel",d=>d===sel).filter(d=>d===sel).raise();
 d3.selectAll(".scroll tbody tr").style("opacity",d=>!ok(d)?.15:seen(d)?.4:1).style("outline",d=>d===sel?"1px solid #2bd3ff":null);if(RP&&sel)RP(sel);hud()}
 function hud(){const w=D.filter(seen).length,n=D.length;document.getElementById("hud").innerHTML=`<div class="tile">TITLES<b>${n}</b></div><div class="tile">WATCHED<b>${w}</b></div><div class="tile">COMPLETE<b>${Math.round(100*w/n)}%</b></div>`}
 function draw(){const T={archive:["Archive","Every title by year. Height = watch priority. Click a dot to open its case file."],compass:["Compass","Vengeance ↔ Justice across, Symbol ↔ Humanity up. Axes auto-zoom; ties are nudged apart."],matrix:["Matrix","90 titles × 8 traits. Click a column to sort by what you're in the mood for."],
 time:["Batman across time","Pick a trait and watch Batman change from 1943 to now. Line = yearly average."],compare:["Batman DNA","Compare two Batmen: each actor's average trait profile across all their titles."],mine:["Your Batman","Built from your ratings (or watched titles): who you resemble and what to watch next."]}[view];
-vt.textContent=T[0];vh.textContent=T[1];const s=d3.select("#stage").html("");RP=null;({archive,compass,matrix,time,compare,mine})[view](s)}
+vt.textContent=T[0];vh.textContent=T[1];const s=d3.select("#stage").html("");RP=null;({archive,compass,matrix,time,compare,mine})[view](s);agent()}
 function dots(g,x,y,r){g.selectAll("circle").data(D).join("circle").attr("class","dot").attr("cx",x).attr("cy",y).attr("fill",col).attr("r",0).on("click",(e,d)=>pick(d))
 .on("mousemove",(e,d)=>{tip.style.display="block";tip.style.left=e.clientX+14+"px";tip.style.top=e.clientY+14+"px";tip.innerHTML=`<b style="color:#2bd3ff">${d.title}</b><br>${d.year} · ${d.actor||"—"}<br>PRIORITY ${f1(d.priority)}`}).on("mouseleave",()=>tip.style.display="none")
 .transition().delay((d,i)=>i*7).duration(450).attr("r",r)}
@@ -119,7 +127,7 @@ const t=s.append("div").attr("class","scroll").append("table");t.append("thead")
 const r=t.append("tbody").selectAll("tr").data(rows).join("tr");r.append("td").attr("class","t").html(d=>`<span class="k" style="background:${col(d)}"></span>${d.year} ${d.title}`).on("click",(e,d)=>pick(d));
 TR.forEach(k=>r.append("td").style("background",d=>c(d.traits[k])).style("color",d=>d.traits[k]>=8.5?"#05080c":"#a9c4d1").text(d=>f1(d.traits[k])))}
 const save=()=>localStorage.setItem("kw2",JSON.stringify(O)),esc=t=>t.replace(/[&<>]/g,c=>"&#"+c.charCodeAt(0)+";"),rate=v=>{v?O.r[sel.id]=+v:delete O.r[sel.id];save()},note=v=>{O.n[sel.id]=v;save()};
-let TT="Justice",RP=null;const C={a:"Kevin Conroy",b:"Christian Bale"},vec=l=>TR.map(k=>d3.mean(l,d=>d.traits[k])),tv=d=>TR.map(k=>d.traits[k]),sim=(a,b)=>Math.max(0,Math.round(100-35*d3.mean(a,(v,i)=>Math.abs(v-b[i])))),
+let TT="Justice",RP=null,PT,TW,LV="",closing=false;const C={a:"Kevin Conroy",b:"Christian Bale"},vec=l=>TR.map(k=>d3.mean(l,d=>d.traits[k])),tv=d=>TR.map(k=>d.traits[k]),sim=(a,b)=>Math.max(0,Math.round(100-35*d3.mean(a,(v,i)=>Math.abs(v-b[i])))),
 actors=()=>{const m=new Map;D.forEach(d=>(d.actor||"").split(" / ").forEach(n=>n&&(m.get(n)||m.set(n,[]).get(n)).push(d)));return new Map([...m].filter(e=>e[1].length>=2).sort((a,b)=>b[1].length-a[1].length))},
 YV=()=>{const r=D.filter(d=>O.r[d.id]),b=r.length>=3?r:D.filter(seen);if(b.length<3)return null;const w=d=>r.length>=3?O.r[d.id]:1;return TR.map(k=>d3.sum(b,d=>w(d)*d.traits[k])/d3.sum(b,w))},
 why=d=>{const y=YV();return TR.map(k=>[k,d.traits[k]]).sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>`${x[0]} ${f1(x[1])}`).join(" · ")+(y?` · ${sim(y,tv(d))}% match to your Batman`:" · rate 3+ titles to get a personal match")};
@@ -141,6 +149,21 @@ function mine(s){const y=YV();if(!y){s.html('<p class="mut">Rate at least 3 titl
 const A=[...actors()].map(([n,l])=>[n,sim(y,vec(l))]).sort((a,b)=>b[1]-a[1]).slice(0,3),R=D.filter(d=>!seen(d)).map(d=>[d,sim(y,tv(d))]).sort((a,b)=>b[1]-a[1]).slice(0,5);
 s.html(`<div style="display:grid;grid-template-columns:minmax(0,430px) 1fr;gap:20px;align-items:center">${radar([{v:y,c:"#2bd3ff"},{v:vec(D),c:"#f2b53b"}],k=>k.toUpperCase())}<div><h2>Closest portrayal</h2>${A.map(a=>`<div class="mono">${a[0]} <b style="color:#2bd3ff">${a[1]}%</b></div>`).join("")}
 <h2 style="margin-top:14px">Watch next</h2><ol>${R.map(r=>`<li onclick="pick(D[${D.indexOf(r[0])}])">${r[0].title} <span class="mut">${r[1]}%</span></li>`).join("")}</ol></div></div><div class="mut">Cyan = your Batman · amber = average of all ${D.length} titles.</div>`)}
+function agent(){const el=document.getElementById("agent");if(view==="compass"){el.innerHTML="";LV=view;return}const[t,q]=brief();
+el.innerHTML=`<div class="agent"><div class="av">A</div><div><div class="nm">ALFRED // ARCHIVE AGENT</div><div class="tx" id="atx"></div><div class="q">“${q}”</div></div></div>`;
+const x=document.getElementById("atx");clearInterval(TW);if(LV===view)x.textContent=t;else{x.classList.add("ty");let i=0;TW=setInterval(()=>{x.textContent=t.slice(0,i+=3);if(i>=t.length){clearInterval(TW);x.classList.remove("ty")}},12)}LV=view}
+function brief(){const f=f1;let t,q;
+if(view==="archive"){const yr=d3.rollups(D,v=>v.length,d=>d.year).sort((a,b)=>b[1]-a[1])[0],ct=d3.rollups(D,v=>v.length,ck).map(([k,n])=>`${n} ${CAT[k][0].toLowerCase()}`).join(" · ");
+t=`Each dot is one title, placed by release year. Height inside a lane shows watch priority on a 4–10 scale, so the best candidates float to the top.\n▸ ${D.length} titles from ${d3.min(D,d=>+d.year)} to ${d3.max(D,d=>+d.year)}: ${ct}. Busiest year: ${yr[0]} (${yr[1]} titles).`;q="Eight decades of cowls, sir. The cave remembers every one."}
+else if(view==="time"){const a=d3.mean(D.filter(d=>+d.year<2000),d=>d.traits[TT]),b=d3.mean(D.filter(d=>+d.year>=2000),d=>d.traits[TT]);
+t=`Pick a trait above. Each dot is a title; the line joins the yearly average, drawn on a 4–10 axis because no score in the archive falls below 4.\n▸ ${TT} averages ${f(a)} before 2000 and ${f(b)} since: ${b>=a?"up":"down"} ${f(Math.abs(Math.round(b*10)-Math.round(a*10))/10)} points.`;q="Trends are only shadows of the men who cast them. Still, shadows are useful."}
+else if(view==="compare"){const A=actors(),a=vec(A.get(C.a)),b=vec(A.get(C.b)),g=a.map((v,i)=>v-b[i]),m=d3.maxIndex(g,Math.abs);
+t=`Each shape is one actor's average across every title they played Batman in. The centre is a score of 2, the outer ring 10, and the glowing core is the baseline. Figures on the right show how far the second actor sits from the first.\n▸ ${C.a} leads on ${g.filter(v=>v>0).length} of 8 traits; the widest gap is ${TR[m]} (${f(Math.abs(g[m]))} points).`;q="Same cowl, different man. The numbers only show where the shadows fall."}
+else if(view==="mine"){const r=D.filter(d=>O.r[d.id]).length,w=D.filter(seen).length;
+t=`Your Batman is the average trait profile of the titles you rated, weighted by rating, or of everything you've watched until you rate three. Match % is 100 minus 35 times the average gap per trait, so a one-point gap everywhere scores 65%.\n▸ Currently built from ${r>=3?r+" rated":w+" watched"} titles. Rate more in a case file to sharpen it.`;q="Taste is a fingerprint, sir. I simply read it back to you."}
+else{const k=TR.includes(sk)?sk:null,top=k?[...D].sort((a,b)=>b.traits[k]-a.traits[k])[0]:D.find(d=>d.priority_rank===1);
+t=`Each cell is a trait score from 4 (dark) to 10 (bright cyan). Click a column header to sort by that trait; faded rows are titles you've watched.\n▸ ${k?`Strongest ${k}: ${top.title} (${f(top.traits[k])}).`:`Top priority overall: ${top.title} (${f(top.priority)}).`}`;q="Ninety files, eight measures. Sort by whatever the mood demands."}
+return[t,q]}
 function side(){const d=sel,sv=seen(d),n=D.filter(x=>x.year===d.year&&x.id<=d.id).length;
 panel.style.setProperty("--am",col(d));panel.style.setProperty("--cy",col(d));panel.innerHTML=`<button class="inf" onclick="dossier()">ⓘ DOSSIER</button><div class="mut mono">CASE ${d.year}-${String(n).padStart(3,"0")} · ${d.category.toUpperCase()}</div><h2 style="margin-top:4px">${d.title}</h2><div class="mut">${d.year} · ${d.actor||"—"} · ${d.family}</div><span class="why">${d.why.toUpperCase()}</span>
 ${radar([{v:tv(d),c:col(d)}],k=>`${k.toUpperCase()} ${f1(d.traits[k])}`)}
